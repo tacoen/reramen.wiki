@@ -1,6 +1,7 @@
 # Class Index
 
  * [[inventory|class_inventory]]
+ * [[itemobject|class_itemobject]]
  * [[npc|class_npc]]
  * [[ramen_documentation|class_ramen_documentation]]
  * [[ramen_extendable|class_ramen_extendable]]
