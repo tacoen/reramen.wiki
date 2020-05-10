@@ -5,7 +5,7 @@ Ramen init level inspection
 | level | code | file |
 | ---- | ---- | ---- |
 | -302 | python | /developer-option.rpy <br>ramen/302-module.rpy <br>ramen/_define.rpy |
-| -301 | python | ramen/301-function.rpy <br>ramen/301-function.rpy <br>ramen/301-function.rpy |
+| -301 | python | ramen/301-function.rpy <br>ramen/301-function.rpy <br>ramen/301-function.rpy ramen|
 | -300 | python | /define.rpy <br>ramen/300-ramen.rpy <br>ramen/300-ramen.rpy |
 | -299 | python | ramen/_define.rpy <br>theme/function.rpy |
 | -290 | python | theme/_define.rpy <br>theme/renpy.rpy |
