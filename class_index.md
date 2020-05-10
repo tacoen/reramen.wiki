@@ -11,6 +11,7 @@
  * [[ramen_ui_tool|class_ramen_ui_tool]]
  * [[ramen_util|class_ramen_util]]
  * [[scene|class_scene]]
+ * [[time_class|class_time_class]]
 
 ---
 
