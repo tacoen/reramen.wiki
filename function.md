@@ -3,9 +3,6 @@
 #### collector
 File: `plugins/dev/function.rpy`
 
-#### dialog_input
-File: `theme/function.rpy`
-
 #### ico
 File: `theme/icons/icons.rpy`
 
@@ -13,6 +10,36 @@ File: `theme/icons/icons.rpy`
 
 #### item
 File: `ramen/200-item.rpy`
+
+#### modal_display
+File: `theme/element/modals.rpy`
+
+  show `modal_display` screen with keyword arguments.
+
+``` python
+    $ modal_display(text='show me some text', title='Information',showtitle=True,align=(0.5,0.5)):
+```
+
+#### modal_input
+File: `theme/element/modals.rpy`
+
+  call `modal_input` screen with keyword arguments.
+
+``` python
+$ res = modal_input(prompt="Your name",default=mc.name,size=(380,150),padding=(16,16,16,32))
+e "Hi! [res]."
+```
+
+Accepted argument:
+
+* default = 'string'
+* prompt = 'string'
+* size = (w,h)
+* padding = (l,t,r,b)
+* align = (xpos,ypos)
+* title = 'string'
+* showtitle = False
+* closebutton = True
 
 #### ramen_notify
 File: `theme/function.rpy`

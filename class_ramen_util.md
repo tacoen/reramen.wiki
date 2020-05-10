@@ -139,6 +139,16 @@ obj.makeobj(args,**kwargs)
 ```
 
 
+### mouse
+
+*Syntax and default parameters:*
+
+``` python
+obj.mouse()
+```
+
+Get Mouse pos, return (x,y)
+
 ### nice_cash
 
 *Syntax and default parameters:*

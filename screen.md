@@ -21,7 +21,7 @@ File: plugins/dev/screen.rpy
 
 ### ingame-hud
 
-File: plugins/ingame-hud.rpy
+File: plugins/hud/ingame-hud.rpy
 
  * hud()
  * hud_shade()
@@ -45,16 +45,10 @@ File: theme/element/choice.rpy
 
 File: theme/element/common.rpy
 
- * tooltip(msg,adjust=(0,0))
+ * tooltip(msg, adjust=(0, 0))
  * skip_indicator()
- * ramen_notify(message,icon='alert')
+ * ramen_notify(message, icon='alert')
  * notify(message)
-
-### confirm
-
-File: theme/element/confirm.rpy
-
- * confirm(message, yes_action, no_action)
 
 ### files
 
@@ -90,7 +84,6 @@ File: theme/element/history.rpy
 
 File: theme/element/input.rpy
 
- * input_dialog(prompt,default_value='None',size=(380,150))
  * input(prompt)
 
 ### main-menu
@@ -105,11 +98,21 @@ File: theme/element/mobile.rpy
 
  * quick_menu()
 
+### modals
+
+File: theme/element/modals.rpy
+
+ * modal(screenname, **kwargs)
+ * modal_display(**kwargs)
+ * modal_input(**kwargs)
+ * modal_test()
+ * confirm(message, yes_action, no_action)
+
 ### navigation
 
 File: theme/element/navigation.rpy
 
- * navigation_hbox(text,action,icon=None)
+ * navigation_hbox(text, action, icon=None)
  * navigation()
 
 ### nvl

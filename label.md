@@ -12,6 +12,8 @@ File: ramen/000-labels.rpy
 File: /script.rpy
 
  * start
+ * .menus
+ * .after
 
 ---
 
