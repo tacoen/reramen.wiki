@@ -1,15 +1,15 @@
 # Class Index
 
- * [[class_inventory|inventory]]
- * [[class_npc|npc]]
- * [[class_ramen_documentation|ramen_documentation]]
- * [[class_ramen_extendable|ramen_extendable]]
- * [[class_ramen_multipersistent|ramen_multipersistent]]
- * [[class_ramen_object|ramen_object]]
- * [[class_ramen_persistent|ramen_persistent]]
- * [[class_ramen_ui_tool|ramen_ui_tool]]
- * [[class_ramen_util|ramen_util]]
- * [[class_scene|scene]]
+ * [[inventory|class_inventory]]
+ * [[npc|class_npc]]
+ * [[ramen_documentation|class_ramen_documentation]]
+ * [[ramen_extendable|class_ramen_extendable]]
+ * [[ramen_multipersistent|class_ramen_multipersistent]]
+ * [[ramen_object|class_ramen_object]]
+ * [[ramen_persistent|class_ramen_persistent]]
+ * [[ramen_ui_tool|class_ramen_ui_tool]]
+ * [[ramen_util|class_ramen_util]]
+ * [[scene|class_scene]]
 
 ---
 
