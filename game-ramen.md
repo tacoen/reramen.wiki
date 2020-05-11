@@ -52,7 +52,6 @@ mc = ramen_multipersistent('mc')
 mc.money = 102
 
 mc.money += 898
-
 ```
 
 * mc.money will be the same in other games that being released using the same `domain/uri`
@@ -65,9 +64,24 @@ Store variables may be changed at any time. If a store variable is changed after
 
 * For store variables that control its function:  https://www.renpy.org/doc/html/store_variables.html
 
+**Comes with Ramen framework:**
+
 ### ramen
 
 Ramen store its function and control under `ramen`
+
+### character
+
+I would like set character as a persistent data but a persistent data must support equality comparison. So use `character` storemodule instead.
+
+``` python
+define character.sysd =Character('',window_background="#0000",what_xalign=0.5)
+
+label start:
+    sysd "Made with Ren'Py [renpy.version_only]"""
+```
+
+* `npc` and `player` use character store module
 
 ---
 
