@@ -47,8 +47,6 @@ File: theme/element/common.rpy
 
  * tooltip(msg, adjust=(0, 0))
  * skip_indicator()
- * ramen_notify(message, icon='alert')
- * notify(message)
 
 ### files
 
@@ -114,6 +112,13 @@ File: theme/element/navigation.rpy
 
  * navigation_hbox(text, action, icon=None)
  * navigation()
+
+### notify
+
+File: theme/element/notify.rpy
+
+ * notify_ico(message, icon='alert')
+ * notify(message)
 
 ### nvl
 

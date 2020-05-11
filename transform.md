@@ -1,9 +1,9 @@
 
 # Transform
 
-### common
+### notify
 
-File: theme/element/common.rpy
+File: theme/element/notify.rpy
 
  * notify_appear
 

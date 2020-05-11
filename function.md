@@ -6,7 +6,16 @@ File: `plugins/dev/function.rpy`
 #### ico
 File: `theme/icons/icons.rpy`
 
-  Translate Ramen Icon Webfont, see demo.html in the 'fonts/icon' for the list
+  Translate Ramen Icon Webfont, see demo.html in the 'theme\icons' for the list
+
+#### icon_tag
+File: `theme/icons/icons.rpy`
+
+  put icons as renpy text_tag
+
+``` python
+e " {icon=alert} Warning "
+```
 
 #### item
 File: `ramen/200-item.rpy`
@@ -41,8 +50,15 @@ Accepted argument:
 * showtitle = False
 * closebutton = True
 
-#### ramen_notify
-File: `theme/function.rpy`
+#### notify_ico
+File: `theme/element/notify.rpy`
+
+  Notify with icon
+
+``` python:
+    $ notify_icon('You see notification with icon','logo-ramen')
+    $ renpy.notify("You see renpy default notification.")
+```
 
 #### rtextformat
 File: `plugins/dev/function.rpy`

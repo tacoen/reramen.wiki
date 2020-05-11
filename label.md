@@ -5,7 +5,8 @@
 
 File: ramen/000-labels.rpy
 
- * ramen_init
+ * ramen_newgame
+ * after_load
 
 ### script
 

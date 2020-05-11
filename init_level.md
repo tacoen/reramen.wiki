@@ -12,6 +12,7 @@ Ramen init level inspection
 | -202 | python | theme/icons/icons.rpy |
 | -200 | python | ramen/200-inventory.rpy<br>ramen/200-item.rpy<br>ramen/200-npc.rpy<br>ramen/200-scene.rpy<br>theme/_define.rpy<br>theme/sound.rpy |
 | -199 | python | plugins/hud/ingame-hud.rpy<br>theme/_define.rpy |
+| -100 | python | ramen/text-tag.rpy |
 | -80 | python | plugins/dev/_define.rpy<br>plugins/dev/mdmaker.rpy |
 | -79 | python | plugins/dev/function.rpy |
 | -11 | renpy | theme/transform.rpy |
@@ -19,7 +20,7 @@ Ramen init level inspection
 | -5 | python | theme/renpy.rpy |
 | -2 | renpy | plugins/dev/mdmaker.rpy<br>theme/gui.rpy |
 | -1 | renpy | theme/element/common.rpy |
-| 0 | python | /define.rpy<br>/developer-option.rpy<br>/options.rpy<br>plugins/hud/ingame-hud.rpy<br>theme/element/modals.rpy<br>theme/element/quickmenu.rpy<br>theme/element/say.rpy<br>theme/gui.rpy |
+| 0 | python | /define.rpy<br>/developer-option.rpy<br>/options.rpy<br>plugins/hud/ingame-hud.rpy<br>theme/element/modals.rpy<br>theme/element/notify.rpy<br>theme/element/quickmenu.rpy<br>theme/element/say.rpy<br>theme/gui.rpy |
 
 
 ---
