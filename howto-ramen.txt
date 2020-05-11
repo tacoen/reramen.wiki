@@ -1,4 +1,4 @@
-# Ramen
+# Ramen Framework 
 
 Ren'Py According Me. a [[Ren'Py|https://www.renpy.org/]] framework for visual novel base game creations.
 
@@ -10,7 +10,7 @@ Ramen utilize and organize Ren'Py persistent data and Store Variable in a concep
 	
 Ref: https://www.renpy.org/doc/html/persistent.html
 
-* Oh, Plese... Persistent data should only store variables!
+* Persistent data should only store variables (quality comparison)!
 * All persistent data was keep in `config.save_directory`. While not None; ramen will not define it, until you delete your persistent data on your *Launcher*. If you had tons of variables, the define process will be skipped
 if it already being defined earlier from the past run. To force it to be defined everything the game run use `ramen.dev=True`.
 * This idea came when I debug the huge Ren'Py's savegame files, and find many unchanged variables. It's came clear to me that savegame files should only store game progres and some settings; not the game or interface definitions.

@@ -17,10 +17,10 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 
 ## Howto
 
+ * [[Ramen Framework|howto-ramen]]
 
 ## Example
 
- * [[Ramen|game-ramen]]
 
 
 ---
