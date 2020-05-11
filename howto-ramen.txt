@@ -26,9 +26,7 @@ def time_word(n):
 	
 n = 2
 n += 1
-
 time_word(n)
-
 ```
 
 * ['Midnight','Morning','Noon','Evening','Night'] willl be defined in persistent data
@@ -53,7 +51,6 @@ the given `domain/uri` address.
 ``` python
 mc = ramen_multipersistent('mc')
 mc.money = 102
-
 mc.money += 898
 ```
 
