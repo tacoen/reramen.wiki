@@ -12,7 +12,7 @@ Ref: https://www.renpy.org/doc/html/persistent.html
 
 * Oh, Plese... Persistent data should only store variables!
 * All persistent data was keep in `config.save_directory`. While not None; ramen will not define it, until you delete your persistent data on your *Launcher*. If you had tons of variables, the define process will be skipped
-if it already being defined earlier from the past run. To force it to be defined everything the game run use `RAMEN_DEV=True`.
+if it already being defined earlier from the past run. To force it to be defined everything the game run use `ramen.dev=True`.
 * This idea came when I debug the huge Ren'Py's savegame files, and find many unchanged variables. It's came clear to me that savegame files should only store game progres and some settings; not the game or interface definitions.
 
 ### Enviroment
@@ -70,6 +70,13 @@ Store variables may be changed at any time. If a store variable is changed after
 
 Ramen store its function and control under `ramen`
 
+``` python
+
+ramen.objects = {}    
+ramen.items=object()
+ramen.seed = datetime.timedelta(0, 0)
+
+```
 ### character
 
 I would like set character as a persistent data but a persistent data must support equality comparison. So use `character` storemodule instead.
@@ -78,7 +85,7 @@ I would like set character as a persistent data but a persistent data must suppo
 define character.sysd =Character('',window_background="#0000",what_xalign=0.5)
 
 label start:
-    sysd "Made with Ren'Py [renpy.version_only]"""
+    sysd "Made with Ren'Py [renpy.version_only]"
 ```
 
 * `npc` and `player` use character store module

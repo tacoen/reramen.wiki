@@ -35,7 +35,7 @@ obj.get(key)
 obj.set(key,value)
 ```
 
-Only Set if RAMEN_DEV is True
+Only Set if ramen.dev is True
 
 ---
 
