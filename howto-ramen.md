@@ -2,9 +2,7 @@
 
 Ren'Py According Me. a [[Ren'Py|https://www.renpy.org/]] framework for visual novel base game creations.
 
-## Features
-
-Ramen utilize and organize Ren'Py persistent data and Store Variable in a concept to make the game more faster and smaller savegame size.
+As a framework Ramen utilize and organize Ren'Py persistent data and Store Variable in a concept to make the game more faster and smaller savegame size.
 
 ## Persistent data
 	
@@ -15,7 +13,7 @@ Ref: https://www.renpy.org/doc/html/persistent.html
 if it already being defined earlier from the past run. To force it to be defined everything the game run use `ramen.dev=True`.
 * This idea came when I debug the huge Ren'Py's savegame files, and find many unchanged variables. It's came clear to me that savegame files should only store game progres and some settings; not the game or interface definitions.
 
-### Enviroment
+### Enviroment (pe)
 
 All persistent data for Ramen's enviroment store in `pe`, So it's a good store point like:
 
@@ -36,7 +34,7 @@ time_word(n)
 * ['Midnight','Morning','Noon','Evening','Night'] willl be defined in persistent data
 * `n` when changed will be store in savegame if you save it. 
 
-### GUI Theme
+### GUI Theme (pt)
 
 ``` python
 pt = ramen_persistent('theme')
@@ -64,8 +62,6 @@ Store variables may be changed at any time. If a store variable is changed after
 
 * For store variables that control its function:  https://www.renpy.org/doc/html/store_variables.html
 
-**Comes with Ramen framework:**
-
 ### ramen
 
 Ramen store its function and control under `ramen`
@@ -77,6 +73,7 @@ ramen.items=object()
 ramen.seed = datetime.timedelta(0, 0)
 
 ```
+
 ### character
 
 I would like set character as a persistent data but a persistent data must support equality comparison. So use `character` storemodule instead.
@@ -89,6 +86,7 @@ label start:
 ```
 
 * `npc` and `player` use character store module
+
 
 ---
 
