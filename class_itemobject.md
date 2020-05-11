@@ -1,4 +1,7 @@
 # itemobject
+
+itemobject handler class
+
 ### init
 
 *Syntax and default parameters:*
@@ -34,6 +37,8 @@ obj.get(key)
 obj.icon(size=(100, 100),color=None)
 ```
 
+Return or generate the icon of your item.
+Put your icon_img.png within the directory where the item being define or set the `dir`.
 
 ### set
 

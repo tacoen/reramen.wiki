@@ -26,6 +26,8 @@ e " {icon=alert} Warning "
 ## item
 File: `ramen/200-item.rpy`
 
+  Return item from `ramen.items` by their id.
+
 ---
 
 ## modal_display
