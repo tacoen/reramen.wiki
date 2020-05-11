@@ -38,7 +38,12 @@ time_word(n)
 
 ``` python
 pt = ramen_persistent('theme')
+pt.nav_background="#112"
+pt.font_text=pe.theme_path+'fonts/WorkSans-Regular.ttf'
 ```
+
+* As you see, we seperated theme data and enviroment data store, so we could adjust a theme.
+* This separations give an options to make and ship a new theme.
 	
 ## MultiPersistent
 
