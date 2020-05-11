@@ -1,14 +1,14 @@
 # Non Class Function
 
-#### collector
+### collector
 File: `plugins/dev/function.rpy`
 
-#### ico
+### ico
 File: `theme/icons/icons.rpy`
 
   Translate Ramen Icon Webfont, see demo.html in the 'theme\icons' for the list
 
-#### icon_tag
+### icon_tag
 File: `theme/icons/icons.rpy`
 
   put icons as renpy text_tag
@@ -17,10 +17,10 @@ File: `theme/icons/icons.rpy`
 e " {icon=alert} Warning "
 ```
 
-#### item
+### item
 File: `ramen/200-item.rpy`
 
-#### modal_display
+### modal_display
 File: `theme/element/modals.rpy`
 
   show `modal_display` screen with keyword arguments.
@@ -29,7 +29,7 @@ File: `theme/element/modals.rpy`
     $ modal_display(text='show me some text', title='Information',showtitle=True,align=(0.5,0.5)):
 ```
 
-#### modal_input
+### modal_input
 File: `theme/element/modals.rpy`
 
   call `modal_input` screen with keyword arguments.
@@ -50,7 +50,7 @@ Accepted argument:
 * showtitle = False
 * closebutton = True
 
-#### notify_ico
+### notify_ico
 File: `theme/element/notify.rpy`
 
   Notify with icon
@@ -60,8 +60,10 @@ File: `theme/element/notify.rpy`
     $ renpy.notify("You see renpy default notification.")
 ```
 
-#### rtextformat
+### rtextformat
 File: `plugins/dev/function.rpy`
+
+---
 
 ---
 
