@@ -1,5 +1,10 @@
 # Non Class Function
 
+## action_shortcut
+File: `plugins/hud/shortcut.rpy`
+
+---
+
 ## collector
 File: `plugins/dev/function.rpy`
 
@@ -23,10 +28,20 @@ e " {icon=alert} Warning "
 
 ---
 
+## inv_resnotify
+File: `plugins/hud/inventory-screen.rpy`
+
+---
+
 ## item
 File: `ramen/200-item.rpy`
 
   Return item from `ramen.items` by their id.
+
+---
+
+## labeloc
+File: `plugins/hud/inventory-screen.rpy`
 
 ---
 

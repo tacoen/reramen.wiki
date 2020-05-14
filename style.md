@@ -3,6 +3,8 @@
 
 | file | list |
 | ---- | ---- |
+| plugins/hud/inventory-screen.rpy | inventory_detail_text<br>inventory_detail_label_text<br>inventory_action_button is button<br>inventory_action_button_text is ramen_gui |
+| plugins/hud/shortcut.rpy | shortcut_icon is ramen_icon<br>shortcut_icon_text is ramen_icon_text<br>shortcut_button is button<br>shortcut_button_text is ramen_gui |
 | theme/element/about.rpy | 'theme_credit'<br>theme_credit is default<br>theme_credit_text<br>about_text is ramen_gui<br>about_label is ramen_label<br>about_label_text is ramen_label_text |
 | theme/element/common.rpy | skip_frame is empty<br>skip_text is ramen_gui<br>skip_triangle is ramen_icon_text |
 | theme/element/files.rpy | page_label is ramen_label<br>page_label_text is ramen_label_text<br>page_button_text is ramen_gui<br>page_label<br>page_label_text<br>page_button<br>page_button_text is ramen_gui<br>page_arrow is ramen_icon<br>page_arrow_text is ramen_icon_text<br>slot_button<br>slot_button_text is ramen_gui<br>slot_time_text is slot_button_text<br>slot_name_text is slot_button_text |

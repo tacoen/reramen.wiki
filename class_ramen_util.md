@@ -130,6 +130,15 @@ obj.labelcallback(name,abnormal)
 ```
 
 
+### limits
+
+*Syntax and default parameters:*
+
+``` python
+obj.limits(value)
+```
+
+
 ### makeobj
 
 *Syntax and default parameters:*

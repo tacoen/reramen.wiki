@@ -27,6 +27,15 @@ obj.cart(item,add=True)
 ```
 
 
+### drop
+
+*Syntax and default parameters:*
+
+``` python
+obj.drop(item_id)
+```
+
+
 ### has
 
 *Syntax and default parameters:*
@@ -45,19 +54,47 @@ obj.item(item_id,dict=False)
 ```
 
 
+### sell
+
+*Syntax and default parameters:*
+
+``` python
+obj.sell(item_id,use_ramen=False)
+```
+
+
+### transfer
+
+*Syntax and default parameters:*
+
+``` python
+obj.transfer(item_id,dst_id)
+```
+
+
 ### use
 
 *Syntax and default parameters:*
 
 ``` python
-obj.use(item_id)
+obj.use(item_id,use_ramen=False)
 ```
 
-Use will return 3 state in array
+Will return array:
 
-- effect
-- deduced
-- depleted
+| index | type | what |
+| --- | --- | --- |
+| 0 | string | item.name/text, None if empty |
+| 1 | boolean | deduced |
+| 2 | boolean | depleted |
+| 3 | tuple | (what,value), False is no effect |
+
+``` python
+res = pocket.use('coke', True)
+
+> ramen.res
+> [ 'fakecola consumed', True, False, ('energy',3) ]
+```
 
 ---
 

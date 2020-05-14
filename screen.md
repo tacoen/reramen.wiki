@@ -29,6 +29,22 @@ File: plugins/hud/ingame-hud.rpy
  * hud_time()
  * hud_bar()
 
+### inventory-screen
+
+File: plugins/hud/inventory-screen.rpy
+
+ * inventory_ui(inv, size=(880,480),align=(0.5,0.5))
+ * inventory_hbox(what,value)
+ * inventory_detail(inv, item, size, align)
+ * inventory_grid(inv,size,align)
+
+### shortcut
+
+File: plugins/hud/shortcut.rpy
+
+ * action_shortcut(shortcuts)
+ * shortcut(text,action,icon)
+
 ### about
 
 File: theme/element/about.rpy
@@ -47,6 +63,12 @@ File: theme/element/common.rpy
 
  * tooltip(msg, adjust=(0, 0))
  * skip_indicator()
+
+### confirm
+
+File: theme/element/confirm.rpy
+
+ * confirm1(message, yes_action, no_action)
 
 ### files
 

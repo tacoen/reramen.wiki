@@ -69,7 +69,6 @@ Store variables may be changed at any time. If a store variable is changed after
 Ramen store its function and control under `ramen`
 
 ``` python
-
 ramen.objects = {}    
 ramen.items=object()
 ramen.seed = datetime.timedelta(0, 0)
