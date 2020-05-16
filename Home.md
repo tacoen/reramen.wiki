@@ -14,6 +14,7 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 
 ## Tips
 
+ * [[Known Error|tips-known_error]]
  * [[Ramen StoreModule|tips-storemodule]]
 
 ## Howto

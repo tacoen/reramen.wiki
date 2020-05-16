@@ -8,6 +8,17 @@ File: ramen/000-labels.rpy
  * ramen_newgame
  * after_load
 
+### 301-function
+
+File: ramen/301-function.rpy
+
+ * rita
+ * .onphone_chat
+ * = kwargs['npc_id'] + '.'+kwargs['prefix']+'_' + kwargs['what']
+ * = kwargs['npc_id'] + '_' + kwargs['what']
+ * = kwargs['what']
+ * = kwargs['what']
+
 ### script
 
 File: /script.rpy
@@ -21,6 +32,8 @@ File: /script.rpy
 File: test/test.rpy
 
  * ramen_test
+ * joan_cobatel
+ * joan_cobatel2
 
 ---
 

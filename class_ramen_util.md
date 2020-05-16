@@ -121,6 +121,24 @@ obj.invertColor(hexColor)
 ```
 
 
+### json_file
+
+*Syntax and default parameters:*
+
+``` python
+obj.json_file(file)
+```
+
+
+### json_write
+
+*Syntax and default parameters:*
+
+``` python
+obj.json_write(file,data)
+```
+
+
 ### labelcallback
 
 *Syntax and default parameters:*
@@ -212,6 +230,75 @@ obj.random_of(array)
 obj.safestr(name)
 ```
 
+
+### sfx
+
+*Syntax and default parameters:*
+
+``` python
+obj.sfx(file,path=None,ext=(u'.ogg', u'.mp3', u'.wav'),**kwargs)
+```
+
+
+### talk
+
+*Syntax and default parameters:*
+
+``` python
+obj.talk(**kwargs)
+```
+
+Let npc and mc do a chat.
+
+### Keyword arguments:
+
+| # | Key | Description |
+| --- | --- | --- |
+| 0 | npc_id | npc.id to talk with |
+| 1 | what | json topic / label |
+| 2 | type | json or label |
+| 3 | prefix | topic id / label prefix |
+
+#### Using Label
+
+``` python
+$ ramu.talk('rita','chat','label','phone')
+```
+
+Make a phone talk using label (fallback):
+
+* `if exist` rita.phone_chat
+* `if exist` rita_chat
+* `if exist` chat
+
+``` python
+
+label rita:
+    ...
+    label .onphone_chat:
+        rita "Let's chat!"
+        mc "Ok!"
+        return
+        
+```
+
+#### Using Json file
+
+``` python
+$ ramu.talk('rita','chat','json')
+```
+
+* file chat.json must on rita npc's path, `rita.json`
+* if no prefix suplied, the line will be randomize
+* In pairing. First Sayer is NPC, followed by MC. '' are muted.
+
+``` chat.json
+
+{
+    "1": ["[mc_name]? Hello", "Yes, [rita.name].",  "See ya!", "Ok." ],
+    "2": ["What?", "Uh Nothing!" ],
+    "3": ["Hello","", "Say something...","","No?" ],
+}
 
 ### uid
 

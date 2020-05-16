@@ -1,6 +1,6 @@
 # Ramen StoreModule
 
-## ramen.dev = True
+## ramen.dev
 
 False - To disable developer mode
 

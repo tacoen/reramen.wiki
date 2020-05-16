@@ -7,6 +7,13 @@ File: plugins/dev/mdmaker.rpy
 
  * rdsa_tools_md()
 
+### plugins-index
+
+File: plugins/dev/plugins-index.rpy
+
+ * rdsa_tools_plugins()
+ * hbox_line(field,value)
+
 ### screen
 
 File: plugins/dev/screen.rpy
@@ -24,7 +31,6 @@ File: plugins/dev/screen.rpy
 File: plugins/hud/ingame-hud.rpy
 
  * hud()
- * hud_shade()
  * hud_cash()
  * hud_time()
  * hud_bar()
@@ -33,6 +39,7 @@ File: plugins/hud/ingame-hud.rpy
 
 File: plugins/hud/inventory-screen.rpy
 
+ * inventory_storage()
  * inventory_ui(inv, size=(880,480),align=(0.5,0.5))
  * inventory_hbox(what,value)
  * inventory_detail(inv, item, size, align)
@@ -126,7 +133,7 @@ File: theme/element/modals.rpy
  * modal_display(**kwargs)
  * modal_input(**kwargs)
  * modal_test()
- * confirm(message, yes_action, no_action)
+ * confirm(message, yes_action, no_action, timeout=None)
 
 ### navigation
 
