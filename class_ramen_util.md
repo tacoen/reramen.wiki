@@ -288,7 +288,8 @@ label rita:
 $ ramu.talk('rita','chat','json')
 ```
 
-* file chat.json must on rita npc's path, `rita.json`
+* file chat.json must on rita npc's path, 
+* `rita.json` must return that file
 * if no prefix suplied, the line will be randomize
 * In pairing. First Sayer is NPC, followed by MC. '' are muted.
 
@@ -299,6 +300,8 @@ $ ramu.talk('rita','chat','json')
     "2": ["What?", "Uh Nothing!" ],
     "3": ["Hello","", "Say something...","","No?" ],
 }
+
+```
 
 ### uid
 
