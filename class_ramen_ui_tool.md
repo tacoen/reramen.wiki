@@ -2,25 +2,25 @@
 
 ### button
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
-obj.button(color,border=<renpy.display.imagelike.Borders object at 0x0399C590>,black=False)
+obj.button(color,border=<renpy.display.imagelike.Borders object at 0x05A57370>,black=False)
 ```
 
 
 ### button_frame
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
-obj.button_frame(color,border=<renpy.display.imagelike.Borders object at 0x0399CA90>,flip=False)
+obj.button_frame(color,border=<renpy.display.imagelike.Borders object at 0x05A574B0>,flip=False)
 ```
 
 
 ### button_underline
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.button_underline(color)
@@ -29,7 +29,7 @@ obj.button_underline(color)
 
 ### metro_button
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.metro_button(color,shcolor)
@@ -38,7 +38,7 @@ obj.metro_button(color,shcolor)
 
 ### metro_pad
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.metro_pad(x)

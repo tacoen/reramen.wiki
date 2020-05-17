@@ -2,7 +2,7 @@
 
 ### create_sideimage
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.create_sideimage(img,temp_img,tag,cut=phone-)
@@ -11,7 +11,7 @@ obj.create_sideimage(img,temp_img,tag,cut=phone-)
 
 ### define_byfile
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.define_byfile()
@@ -20,7 +20,7 @@ obj.define_byfile()
 
 ### init
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.init(id=None,**kwargs)
@@ -29,7 +29,7 @@ obj.init(id=None,**kwargs)
 
 ### relation
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.relation(what=None,point=None)
@@ -48,7 +48,7 @@ mia.relation('obedience',3)
 
 ### relation_dict
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.relation_dict(**kwargs)
@@ -66,7 +66,7 @@ mia.relation_dict(like=8,hate=3)
 
 ### set_phonenum
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.set_phonenum(fordig=None)

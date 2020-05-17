@@ -5,7 +5,7 @@ See: https://www.w3schools.com/python/python_datetime.asp
 
 ### init
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj = ramen_time(y=2020,m=1,d=18,h=13,min=0)
@@ -14,7 +14,7 @@ obj = ramen_time(y=2020,m=1,d=18,h=13,min=0)
 
 ### adv
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.adv(a=1,block=False)
@@ -23,7 +23,7 @@ obj.adv(a=1,block=False)
 
 ### clock
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.clock()
@@ -32,7 +32,7 @@ obj.clock()
 
 ### cond
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.cond(word=True)
@@ -41,7 +41,7 @@ obj.cond(word=True)
 
 ### ico
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.ico(word=True)
@@ -50,7 +50,7 @@ obj.ico(word=True)
 
 ### nextday
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.nextday(a=8,block=False)
@@ -59,7 +59,7 @@ obj.nextday(a=8,block=False)
 
 ### populate
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.populate()
@@ -68,7 +68,7 @@ obj.populate()
 
 ### word
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.word(word=True)

@@ -2,7 +2,7 @@
 Base: [[ramen_object]]
 ### init
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj = inventory(id=None,**kwargs)
@@ -11,7 +11,7 @@ obj = inventory(id=None,**kwargs)
 
 ### add
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.add(item)
@@ -20,7 +20,7 @@ obj.add(item)
 
 ### cart
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.cart(item,add=True)
@@ -29,7 +29,7 @@ obj.cart(item,add=True)
 
 ### drop
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.drop(item_id)
@@ -38,7 +38,7 @@ obj.drop(item_id)
 
 ### has
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.has(item_id)
@@ -47,7 +47,7 @@ obj.has(item_id)
 
 ### item
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.item(item_id,dict=False)
@@ -56,7 +56,7 @@ obj.item(item_id,dict=False)
 
 ### sell
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.sell(item_id,use_ramen=False)
@@ -65,7 +65,7 @@ obj.sell(item_id,use_ramen=False)
 
 ### transfer
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.transfer(item_id,dst_id)
@@ -74,7 +74,7 @@ obj.transfer(item_id,dst_id)
 
 ### use
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.use(item_id,use_ramen=False)

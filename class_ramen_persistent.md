@@ -11,7 +11,7 @@ pe.font = 'dejavu.ttf'
 
 ### init
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj = ramen_persistent(id=None,**kwargs)
@@ -20,7 +20,7 @@ obj = ramen_persistent(id=None,**kwargs)
 
 ### _get
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj._get(key)
@@ -29,7 +29,7 @@ obj._get(key)
 
 ### _set
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj._set(key,value)

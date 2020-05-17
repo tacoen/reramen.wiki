@@ -4,7 +4,7 @@ ramen_object is object() with function
 
 ### init
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj = ramen_object(**kwargs)
@@ -13,7 +13,7 @@ obj = ramen_object(**kwargs)
 
 ### _get
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj._get(key)
@@ -22,7 +22,7 @@ obj._get(key)
 
 ### _set
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj._set(key,value)
@@ -31,7 +31,7 @@ obj._set(key,value)
 
 ### init
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.init(id=None,**kwargs)
@@ -40,7 +40,7 @@ obj.init(id=None,**kwargs)
 
 ### kdict
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.kdict(key=None,**kwargs)
@@ -49,7 +49,7 @@ obj.kdict(key=None,**kwargs)
 
 ### makeid
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.makeid(id=None)
@@ -58,7 +58,7 @@ obj.makeid(id=None)
 
 ### setdir
 
-<span style='color:red'>**Syntax and default parameters:**</span>
+*Syntax and default parameters:*
 
 ``` python
 obj.setdir(path=None)
