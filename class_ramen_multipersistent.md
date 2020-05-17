@@ -1,5 +1,4 @@
 # ramen_multipersistent
-Base: [[ramen_object]]
 
 ramen_mutlipersistent is renpy multi persistent store for ramen's game progress.
 

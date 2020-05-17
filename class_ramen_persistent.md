@@ -1,5 +1,4 @@
 # ramen_persistent
-Base: [[ramen_object]]
 
 Ramen_persistent is renpy persistent store for ramen's game enviroment.
 

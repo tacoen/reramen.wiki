@@ -1,5 +1,4 @@
 # inventory
-Base: [[ramen_object]]
 ### init
 
 *Syntax and default parameters:*
