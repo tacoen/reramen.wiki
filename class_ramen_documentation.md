@@ -1,4 +1,5 @@
 # ramen_documentation
+Base: [[(<class 'renpy.python.RevertableObject'>,)]]
 
 Create a md documentations from __doc__. base on pydoc but customized for renpy/ramen
 

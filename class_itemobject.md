@@ -1,4 +1,5 @@
 # itemobject
+Base: [[(<class 'renpy.python.RevertableObject'>,)]]
 
 itemobject handler class
 

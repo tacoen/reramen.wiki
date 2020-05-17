@@ -1,4 +1,5 @@
 # ramen_object
+Base: [[(<class 'renpy.python.RevertableObject'>,)]]
 
 ramen_object is object() with function
 

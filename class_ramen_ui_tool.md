@@ -1,11 +1,12 @@
 # ramen_ui_tool
+Base: [[(<class 'renpy.python.RevertableObject'>,)]]
 
 ### button
 
 *Syntax and default parameters:*
 
 ``` python
-obj.button(color,border=<renpy.display.imagelike.Borders object at 0x05238190>,black=False)
+obj.button(color,border=<renpy.display.imagelike.Borders object at 0x036C11D0>,black=False)
 ```
 
 
@@ -14,7 +15,7 @@ obj.button(color,border=<renpy.display.imagelike.Borders object at 0x05238190>,b
 *Syntax and default parameters:*
 
 ``` python
-obj.button_frame(color,border=<renpy.display.imagelike.Borders object at 0x05238110>,flip=False)
+obj.button_frame(color,border=<renpy.display.imagelike.Borders object at 0x036C14D0>,flip=False)
 ```
 
 

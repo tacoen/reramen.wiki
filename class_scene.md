@@ -1,4 +1,5 @@
 # scene
+Base: [[(<class 'store.ramen_extendable'>,)]]
 
 ### define_byfile
 

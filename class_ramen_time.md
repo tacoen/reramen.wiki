@@ -1,4 +1,5 @@
 # ramen_time
+Base: [[(<class 'renpy.python.RevertableObject'>,)]]
 
 See: https://docs.python.org/2/library/datetime.html
 See: https://www.w3schools.com/python/python_datetime.asp

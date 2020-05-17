@@ -1,4 +1,5 @@
 # ramen_apps
+Base: [[(<class 'store.ramen_extendable'>,)]]
 
 ### init
 

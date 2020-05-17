@@ -1,4 +1,5 @@
 # npc
+Base: [[(<class 'store.ramen_extendable'>,)]]
 
 ### create_sideimage
 

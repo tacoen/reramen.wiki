@@ -1,4 +1,5 @@
 # ramen_extendable
+Base: [[(<class 'store.ramen_object'>,)]]
 ### init
 
 *Syntax and default parameters:*

@@ -1,4 +1,5 @@
 # inventory
+Base: [[(<class 'store.ramen_object'>,)]]
 ### init
 
 *Syntax and default parameters:*

@@ -1,4 +1,5 @@
 # ramen_util
+Base: [[(<class 'renpy.python.RevertableObject'>,)]]
 
 ### character
 
