@@ -8,6 +8,7 @@ Base: [[ramen_object]]
 obj = ramen_extendable(id=None,**kwargs)
 ```
 
+ramen_object extended with `id` and `dir`, and can be chained with `init`
 
 ### extend
 
@@ -17,15 +18,17 @@ obj = ramen_extendable(id=None,**kwargs)
 obj.extend()
 ```
 
+extend the ramen_object to the directory
 
-### register
+### ro_register
 
 *Syntax and default parameters:*
 
 ``` python
-obj.register()
+obj.ro_register()
 ```
 
+all ramen_extendable object are registered on `ramen.object`
 
 ---
 

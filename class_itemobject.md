@@ -20,15 +20,6 @@ obj.copy()
 ```
 
 
-### get
-
-*Syntax and default parameters:*
-
-``` python
-obj.get(key)
-```
-
-
 ### icon
 
 *Syntax and default parameters:*
@@ -39,15 +30,6 @@ obj.icon(size=(100, 100),color=None)
 
 Return or generate the icon of your item.
 Put your icon_img.png within the directory where the item being define or set the `dir`.
-
-### set
-
-*Syntax and default parameters:*
-
-``` python
-obj.set(key,value)
-```
-
 
 ---
 

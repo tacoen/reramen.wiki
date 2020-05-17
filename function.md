@@ -91,11 +91,6 @@ File: `theme/element/notify.rpy`
 
 ---
 
-## npc_get
-File: `ramen/200-npc.rpy`
-
----
-
 ## plugin
 File: `ramen/300-plugins.rpy`
 

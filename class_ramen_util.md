@@ -194,6 +194,15 @@ obj.nicenaming(name,prefix,suffix)
 ```
 
 
+### npc
+
+*Syntax and default parameters:*
+
+``` python
+obj.npc(npc_id,what)
+```
+
+
 ### random_color
 
 *Syntax and default parameters:*

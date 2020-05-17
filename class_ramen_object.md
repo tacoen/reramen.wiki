@@ -11,15 +11,6 @@ obj = ramen_object(**kwargs)
 ```
 
 
-### get
-
-*Syntax and default parameters:*
-
-``` python
-obj.get(key)
-```
-
-
 ### init
 
 *Syntax and default parameters:*
@@ -44,15 +35,6 @@ obj.kdict(key=None,**kwargs)
 
 ``` python
 obj.makeid(id=None)
-```
-
-
-### set
-
-*Syntax and default parameters:*
-
-``` python
-obj.set(key,value)
 ```
 
 

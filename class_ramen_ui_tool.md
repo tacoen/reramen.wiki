@@ -5,7 +5,7 @@
 *Syntax and default parameters:*
 
 ``` python
-obj.button(color,border=<renpy.display.imagelike.Borders object at 0x0C07BD50>,black=False)
+obj.button(color,border=<renpy.display.imagelike.Borders object at 0x0492C370>,black=False)
 ```
 
 
@@ -14,7 +14,7 @@ obj.button(color,border=<renpy.display.imagelike.Borders object at 0x0C07BD50>,b
 *Syntax and default parameters:*
 
 ``` python
-obj.button_frame(color,border=<renpy.display.imagelike.Borders object at 0x0C07BC10>,flip=False)
+obj.button_frame(color,border=<renpy.display.imagelike.Borders object at 0x0492C390>,flip=False)
 ```
 
 

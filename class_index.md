@@ -3,6 +3,7 @@
  * [[inventory|class_inventory]]
  * [[itemobject|class_itemobject]]
  * [[npc|class_npc]]
+ * [[ramen_apps|class_ramen_apps]]
  * [[ramen_documentation|class_ramen_documentation]]
  * [[ramen_extendable|class_ramen_extendable]]
  * [[ramen_multipersistent|class_ramen_multipersistent]]
