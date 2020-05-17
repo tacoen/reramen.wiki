@@ -11,6 +11,24 @@ obj = ramen_object(**kwargs)
 ```
 
 
+### _get
+
+*Syntax and default parameters:*
+
+``` python
+obj._get(key)
+```
+
+
+### _set
+
+*Syntax and default parameters:*
+
+``` python
+obj._set(key,value)
+```
+
+
 ### init
 
 *Syntax and default parameters:*
