@@ -2,7 +2,7 @@
 
 ### cb_dialing
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.cb_dialing(event,interact=False,**kwargs)
@@ -12,7 +12,7 @@ Provide callback function for `phone_dialing`.
 
 ### cb_hangup
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.cb_hangup(event,interact=False,**kwargs)
@@ -22,10 +22,10 @@ Provide callback function for `phone_hangup`.
 
 ### incoming
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
-obj.incoming(npc_id,what=None,type=label,prefix=False,side=oncall,transform=<ATL Transform 4cc2b90 (u'game/theme/transform.rpy', 58)>)
+obj.incoming(npc_id,what=None,type=label,prefix=False,side=oncall,transform=<ATL Transform 30eab90 (u'game/theme/transform.rpy', 58)>)
 ```
 
 See: phonecall.talk
@@ -36,7 +36,7 @@ $ phonecall.incoming('rita','chat','json')
 
 ### outcoming
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.outcoming(npc_id,what=None,type=label,prefix=False)
@@ -50,10 +50,10 @@ $ phonecall.outcoming('rita','chat')
 
 ### talk
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
-obj.talk(npc_id,what=None,type=label,prefix=False,side=oncall,transform=<ATL Transform 4cc2b90 (u'game/theme/transform.rpy', 58)>)
+obj.talk(npc_id,what=None,type=label,prefix=False,side=oncall,transform=<ATL Transform 30eab90 (u'game/theme/transform.rpy', 58)>)
 ```
 
 ``` python

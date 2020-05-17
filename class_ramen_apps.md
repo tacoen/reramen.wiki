@@ -2,7 +2,7 @@
 
 ### init
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.init(id=None,**kwargs)
@@ -11,7 +11,7 @@ obj.init(id=None,**kwargs)
 
 ### register
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.register(what=None,**kwargs)

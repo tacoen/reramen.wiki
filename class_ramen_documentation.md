@@ -4,7 +4,7 @@ Create a md documentations from __doc__. base on pydoc but customized for renpy/
 
 ### init
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj = ramen_documentation(**kwagrs)
@@ -13,7 +13,7 @@ obj = ramen_documentation(**kwagrs)
 
 ### build
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.build(rprint=True)
@@ -22,7 +22,7 @@ obj.build(rprint=True)
 
 ### class_index
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.class_index(filename,ndx,ndx_st,footer)
@@ -31,7 +31,7 @@ obj.class_index(filename,ndx,ndx_st,footer)
 
 ### collect
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.collect(what,st)
@@ -40,7 +40,7 @@ obj.collect(what,st)
 
 ### collect_init
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.collect_init(st)
@@ -49,7 +49,7 @@ obj.collect_init(st)
 
 ### collect_style
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.collect_style()
@@ -58,7 +58,7 @@ obj.collect_style()
 
 ### getclass
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.getclass()
@@ -67,7 +67,7 @@ obj.getclass()
 
 ### getfunc
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.getfunc()
@@ -76,7 +76,7 @@ obj.getfunc()
 
 ### geth1
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.geth1(mdfile)
@@ -85,7 +85,7 @@ obj.geth1(mdfile)
 
 ### mdindex
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.mdindex(what,st)
@@ -94,7 +94,7 @@ obj.mdindex(what,st)
 
 ### setting
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.setting(**kwagrs)
@@ -103,7 +103,7 @@ obj.setting(**kwagrs)
 
 ### wrapper
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.wrapper(sts)
@@ -112,7 +112,7 @@ obj.wrapper(sts)
 
 ### write
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.write(mdfile,sts)

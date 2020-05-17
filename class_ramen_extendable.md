@@ -2,7 +2,7 @@
 Base: [[ramen_object]]
 ### init
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj = ramen_extendable(id=None,**kwargs)
@@ -12,7 +12,7 @@ ramen_object extended with `id` and `dir`, and can be chained with `init`
 
 ### extend
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.extend()
@@ -22,7 +22,7 @@ extend the ramen_object to the directory
 
 ### ro_register
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.ro_register()

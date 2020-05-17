@@ -4,7 +4,7 @@ itemobject handler class
 
 ### init
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj = itemobject(id,**kwargs)
@@ -13,7 +13,7 @@ obj = itemobject(id,**kwargs)
 
 ### _get
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj._get(key)
@@ -22,7 +22,7 @@ obj._get(key)
 
 ### _set
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj._set(key,value)
@@ -31,7 +31,7 @@ obj._set(key,value)
 
 ### copy
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.copy()
@@ -40,7 +40,7 @@ obj.copy()
 
 ### icon
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.icon(size=(100, 100),color=None)

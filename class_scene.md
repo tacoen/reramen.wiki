@@ -2,7 +2,7 @@
 
 ### define_byfile
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.define_byfile()
@@ -11,7 +11,7 @@ obj.define_byfile()
 
 ### init
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.init(id=None,**kwargs)

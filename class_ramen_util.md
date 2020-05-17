@@ -2,7 +2,7 @@
 
 ### character
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.character(id,name=None,**kwargs)
@@ -12,7 +12,7 @@ Define character
 
 ### cycle
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.cycle(current,array)
@@ -21,7 +21,7 @@ obj.cycle(current,array)
 
 ### ezfile
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.ezfile(file,ext=(u'.webp', u'.png', u'.jpg'))
@@ -30,7 +30,7 @@ obj.ezfile(file,ext=(u'.webp', u'.png', u'.jpg'))
 
 ### ezfile2
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.ezfile2(file,default=<Color #00001199>,ext=(u'.webp', u'.png', u'.jpg'))
@@ -39,7 +39,7 @@ obj.ezfile2(file,default=<Color #00001199>,ext=(u'.webp', u'.png', u'.jpg'))
 
 ### file_info
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.file_info(file)
@@ -61,7 +61,7 @@ Note: `dir` and `path` doesn't had trailing slash.
 
 ### file_write
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.file_write(file,sts)
@@ -70,7 +70,7 @@ obj.file_write(file,sts)
 
 ### files
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.files(dir=False,key=False,ext=False)
@@ -87,7 +87,7 @@ Return file list from `persisten.files`
 
 ### getdir
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.getdir()
@@ -96,7 +96,7 @@ obj.getdir()
 
 ### hline
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.hline(size,color=#fff)
@@ -105,7 +105,7 @@ obj.hline(size,color=#fff)
 
 ### img_hover
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.img_hover(img,hover_color=None,size=(100, 100))
@@ -114,7 +114,7 @@ obj.img_hover(img,hover_color=None,size=(100, 100))
 
 ### invertColor
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.invertColor(hexColor)
@@ -123,7 +123,7 @@ obj.invertColor(hexColor)
 
 ### json_file
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.json_file(file)
@@ -132,7 +132,7 @@ obj.json_file(file)
 
 ### json_write
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.json_write(file,data)
@@ -141,7 +141,7 @@ obj.json_write(file,data)
 
 ### labelcallback
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.labelcallback(name,abnormal)
@@ -150,7 +150,7 @@ obj.labelcallback(name,abnormal)
 
 ### limits
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.limits(value)
@@ -159,7 +159,7 @@ obj.limits(value)
 
 ### makeobj
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.makeobj(args,**kwargs)
@@ -168,7 +168,7 @@ obj.makeobj(args,**kwargs)
 
 ### mouse
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.mouse()
@@ -178,7 +178,7 @@ Get Mouse pos, return (x,y)
 
 ### nice_cash
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.nice_cash(n)
@@ -187,7 +187,7 @@ obj.nice_cash(n)
 
 ### nicenaming
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.nicenaming(name,prefix,suffix)
@@ -196,7 +196,7 @@ obj.nicenaming(name,prefix,suffix)
 
 ### npc
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.npc(npc_id,what)
@@ -205,7 +205,7 @@ obj.npc(npc_id,what)
 
 ### random_color
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.random_color(lo=0,hi=255)
@@ -215,7 +215,7 @@ Return random hex Color
 
 ### random_int
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.random_int(min=0,max=100)
@@ -224,7 +224,7 @@ obj.random_int(min=0,max=100)
 
 ### random_of
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.random_of(array)
@@ -233,7 +233,7 @@ obj.random_of(array)
 
 ### safestr
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.safestr(name)
@@ -242,7 +242,7 @@ obj.safestr(name)
 
 ### sfx
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.sfx(file,path=None,ext=(u'.ogg', u'.mp3', u'.wav'),**kwargs)
@@ -251,7 +251,7 @@ obj.sfx(file,path=None,ext=(u'.ogg', u'.mp3', u'.wav'),**kwargs)
 
 ### talk
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.talk(**kwargs)
@@ -314,7 +314,7 @@ $ ramu.talk('rita','chat','json')
 
 ### uid
 
-*Syntax and default parameters:*
+<span style='color:red'>**Syntax and default parameters:**</span>
 
 ``` python
 obj.uid()
