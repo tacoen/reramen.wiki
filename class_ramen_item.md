@@ -1,19 +1,19 @@
-# itemobject
+# ramen_item
 
-itemobject handler class
+ramen_item handler class
 
 ### init
 
-**Syntax and default parameters:**
+*Syntax and default parameters:*
 
 ``` python
-obj = itemobject(id,**kwargs)
+obj = ramen_item(id,**kwargs)
 ```
 
 
 ### _get
 
-**Syntax and default parameters:**
+*Syntax and default parameters:*
 
 ``` python
 obj._get(key)
@@ -22,7 +22,7 @@ obj._get(key)
 
 ### _set
 
-**Syntax and default parameters:**
+*Syntax and default parameters:*
 
 ``` python
 obj._set(key,value)
@@ -31,7 +31,7 @@ obj._set(key,value)
 
 ### copy
 
-**Syntax and default parameters:**
+*Syntax and default parameters:*
 
 ``` python
 obj.copy()
@@ -40,7 +40,7 @@ obj.copy()
 
 ### icon
 
-**Syntax and default parameters:**
+*Syntax and default parameters:*
 
 ``` python
 obj.icon(size=(100, 100),color=None)

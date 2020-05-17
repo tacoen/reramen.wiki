@@ -1,11 +1,11 @@
 # Class Index
 
  * [[inventory|class_inventory]]
- * [[itemobject|class_itemobject]]
  * [[npc|class_npc]]
  * [[ramen_apps|class_ramen_apps]]
  * [[ramen_documentation|class_ramen_documentation]]
  * [[ramen_extendable|class_ramen_extendable]]
+ * [[ramen_item|class_ramen_item]]
  * [[ramen_multipersistent|class_ramen_multipersistent]]
  * [[ramen_object|class_ramen_object]]
  * [[ramen_persistent|class_ramen_persistent]]

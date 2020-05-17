@@ -3,7 +3,7 @@ Base: [[class_ramen_extendable]]
 
 ### define_byfile
 
-**Syntax and default parameters:**
+*Syntax and default parameters:*
 
 ``` python
 obj.define_byfile()
@@ -12,7 +12,7 @@ obj.define_byfile()
 
 ### init
 
-**Syntax and default parameters:**
+*Syntax and default parameters:*
 
 ``` python
 obj.init(id=None,**kwargs)
