@@ -1,9 +1,9 @@
 # npc
-Base: [[(<class 'store.ramen_extendable'>,)]]
+Base: [[class_ramen_extendable]]
 
 ### create_sideimage
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.create_sideimage(img,temp_img,tag,cut=phone-)
@@ -12,7 +12,7 @@ obj.create_sideimage(img,temp_img,tag,cut=phone-)
 
 ### define_byfile
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.define_byfile()
@@ -21,7 +21,7 @@ obj.define_byfile()
 
 ### init
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.init(id=None,**kwargs)
@@ -30,7 +30,7 @@ obj.init(id=None,**kwargs)
 
 ### relation
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.relation(what=None,point=None)
@@ -49,7 +49,7 @@ mia.relation('obedience',3)
 
 ### relation_dict
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.relation_dict(**kwargs)
@@ -67,7 +67,7 @@ mia.relation_dict(like=8,hate=3)
 
 ### set_phonenum
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.set_phonenum(fordig=None)

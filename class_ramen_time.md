@@ -1,12 +1,11 @@
 # ramen_time
-Base: [[(<class 'renpy.python.RevertableObject'>,)]]
 
 See: https://docs.python.org/2/library/datetime.html
 See: https://www.w3schools.com/python/python_datetime.asp
 
 ### init
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj = ramen_time(y=2020,m=1,d=18,h=13,min=0)
@@ -15,7 +14,7 @@ obj = ramen_time(y=2020,m=1,d=18,h=13,min=0)
 
 ### adv
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.adv(a=1,block=False)
@@ -24,7 +23,7 @@ obj.adv(a=1,block=False)
 
 ### clock
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.clock()
@@ -33,7 +32,7 @@ obj.clock()
 
 ### cond
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.cond(word=True)
@@ -42,7 +41,7 @@ obj.cond(word=True)
 
 ### ico
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.ico(word=True)
@@ -51,7 +50,7 @@ obj.ico(word=True)
 
 ### nextday
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.nextday(a=8,block=False)
@@ -60,7 +59,7 @@ obj.nextday(a=8,block=False)
 
 ### populate
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.populate()
@@ -69,7 +68,7 @@ obj.populate()
 
 ### word
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.word(word=True)

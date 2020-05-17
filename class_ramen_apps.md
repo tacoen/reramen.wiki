@@ -1,9 +1,9 @@
 # ramen_apps
-Base: [[(<class 'store.ramen_extendable'>,)]]
+Base: [[class_ramen_extendable]]
 
 ### init
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.init(id=None,**kwargs)
@@ -12,7 +12,7 @@ obj.init(id=None,**kwargs)
 
 ### register
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.register(what=None,**kwargs)

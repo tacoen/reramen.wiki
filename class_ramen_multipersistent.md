@@ -1,5 +1,5 @@
 # ramen_multipersistent
-Base: [[(<class 'store.ramen_object'>,)]]
+Base: [[class_ramen_object]]
 
 ramen_mutlipersistent is renpy multi persistent store for ramen's game progress.
 
@@ -17,7 +17,7 @@ mc.stat.vital = 9
 
 ### init
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj = ramen_multipersistent(id=None,**kwargs)
@@ -26,7 +26,7 @@ obj = ramen_multipersistent(id=None,**kwargs)
 
 ### _get
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj._get(key)
@@ -35,7 +35,7 @@ obj._get(key)
 
 ### _set
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj._set(key,value)

@@ -1,5 +1,5 @@
 # ramen_persistent
-Base: [[(<class 'store.ramen_object'>,)]]
+Base: [[class_ramen_object]]
 
 Ramen_persistent is renpy persistent store for ramen's game enviroment.
 
@@ -11,7 +11,7 @@ pe.font = 'dejavu.ttf'
 
 ### init
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj = ramen_persistent(id=None,**kwargs)
@@ -20,7 +20,7 @@ obj = ramen_persistent(id=None,**kwargs)
 
 ### _get
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj._get(key)
@@ -29,7 +29,7 @@ obj._get(key)
 
 ### _set
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj._set(key,value)

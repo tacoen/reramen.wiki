@@ -1,11 +1,10 @@
 # ramen_object
-Base: [[(<class 'renpy.python.RevertableObject'>,)]]
 
 ramen_object is object() with function
 
 ### init
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj = ramen_object(**kwargs)
@@ -14,7 +13,7 @@ obj = ramen_object(**kwargs)
 
 ### _get
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj._get(key)
@@ -23,7 +22,7 @@ obj._get(key)
 
 ### _set
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj._set(key,value)
@@ -32,7 +31,7 @@ obj._set(key,value)
 
 ### init
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.init(id=None,**kwargs)
@@ -41,7 +40,7 @@ obj.init(id=None,**kwargs)
 
 ### kdict
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.kdict(key=None,**kwargs)
@@ -50,7 +49,7 @@ obj.kdict(key=None,**kwargs)
 
 ### makeid
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.makeid(id=None)
@@ -59,7 +58,7 @@ obj.makeid(id=None)
 
 ### setdir
 
-*Syntax and default parameters:*
+**Syntax and default parameters:**
 
 ``` python
 obj.setdir(path=None)
