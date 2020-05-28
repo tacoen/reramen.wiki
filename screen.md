@@ -1,28 +1,42 @@
 
 # Screen
 
+### console
+
+File: dev/console.rpy
+
+ * _console
+
+### etc
+
+File: dev/etc.rpy
+
+ * showimg(img)
+ * rdsa_tools_icons()
+
 ### mdmaker
 
-File: plugins/dev/mdmaker.rpy
+File: dev/mdmaker.rpy
 
  * rdsa_tools_md()
 
 ### plugins-index
 
-File: plugins/dev/plugins-index.rpy
+File: dev/plugins-index.rpy
 
  * rdsa_tools_plugins()
- * hbox_line(field,value)
+ * hbox_line(field, value)
 
 ### screen
 
-File: plugins/dev/screen.rpy
+File: dev/screen.rpy
 
  * ramen_dev_screen()
- * rds_win(obj,obj_type)
- * rds_getasset(obj_type,obj)
+ * rds_win(obj, obj_type)
+ * rds_getasset(obj_type, obj)
  * rds_dictparam(asset)
  * rds_side(obj_type)
+ * rds_side_menuitem(t, obj_type)
  * rds_obj_child(obj_type)
  * rds_topbar(title)
 
@@ -40,17 +54,68 @@ File: plugins/hud/ingame-hud.rpy
 File: plugins/hud/inventory-screen.rpy
 
  * inventory_storage()
- * inventory_ui(inv, size=(880,480), align=(0.5,0.5), name='inventory_ui')
- * inventory_hbox(what,value)
+ * inventory_ui(inv, size=(880, 480), align=(0.5, 0.5), name='inventory_ui')
+ * inventory_hbox(what, value)
  * inventory_detail(inv, item, size, align)
- * inventory_grid(inv,size,align)
+ * inventory_grid(inv, size, align)
 
 ### shortcut
 
 File: plugins/hud/shortcut.rpy
 
  * action_shortcut(shortcuts)
- * shortcut(text,action,icon)
+ * shortcut(text, action, icon)
+
+### 200-scene-map
+
+File: ramen/200-scene-map.rpy
+
+ * scene_baseimg(obj,scene_img)
+ * scene_map()
+ * scene_overlay(img)
+
+### 300-plugins
+
+File: ramen/300-plugins.rpy
+
+ * ramen_episodes_menu()
+ * ramen_episodes_detail(episode)
+
+### money
+
+File: smartphone/money/money.rpy
+
+ * smphone_apps_money(var, page)
+
+### sms
+
+File: smartphone/msg/sms.rpy
+
+ * smphone_apps_sms(var, page)
+ * smphone_apps_sms_list(app, var, page)
+ * smphone_apps_sms_reply(app, var, page)
+ * smphone_apps_sms_view(app, var, page)
+
+### relation_define
+
+File: smartphone/relation/relation_define.rpy
+
+ * smphone_apps_relation(var, page)
+
+### smartphone
+
+File: smartphone/smartphone.rpy
+
+ * smphone_window()
+ * smphone_ui()
+ * smphone_launcher()
+ * smphone_viewport(title, hcolor)
+
+### taskme
+
+File: smartphone/task/taskme.rpy
+
+ * smphone_apps_task(var, page)
 
 ### about
 
@@ -173,6 +238,12 @@ File: theme/element/quickmenu.rpy
 File: theme/element/say.rpy
 
  * say(who, what)
+
+### screens
+
+File: theme/screens.rpy
+
+ * hbox_line(what,value,field_width=180,fa=0.0,va=1.0)
 
 ---
 

@@ -1,12 +1,29 @@
 # Non Class Function
 
+## Event
+File: `ramen/200-events.rpy`
+
+  Return event from `ramen.events` by their id.
+
+---
+
 ## action_shortcut
 File: `plugins/hud/shortcut.rpy`
 
 ---
 
 ## collector
-File: `plugins/dev/function.rpy`
+File: `dev/_define.rpy`
+
+---
+
+## door
+File: `test/e1/test.rpy`
+
+---
+
+## font_uitag
+File: `theme/function.rpy`
 
 ---
 
@@ -94,10 +111,27 @@ File: `theme/element/notify.rpy`
 ## plugin
 File: `ramen/300-plugins.rpy`
 
+  Load plugins-information
+
+---
+
+## ramen_plugins_build
+File: `ramen/300-plugins.rpy`
+
 ---
 
 ## rtextformat
-File: `plugins/dev/function.rpy`
+File: `dev/_define.rpy`
+
+---
+
+## scene_map
+File: `ramen/200-scene-map.rpy`
+
+---
+
+## showimg
+File: `dev/etc.rpy`
 
 ---
 

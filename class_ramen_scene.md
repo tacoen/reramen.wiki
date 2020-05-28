@@ -10,12 +10,30 @@ obj.define_byfile()
 ```
 
 
+### define_map
+
+*Syntax and default parameters:*
+
+``` python
+obj.define_map(map,**kwargs)
+```
+
+
 ### init
 
 *Syntax and default parameters:*
 
 ``` python
 obj.init(id=None,**kwargs)
+```
+
+
+### reinit
+
+*Syntax and default parameters:*
+
+``` python
+obj.reinit()
 ```
 
 

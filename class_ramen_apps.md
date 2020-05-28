@@ -1,6 +1,24 @@
 # ramen_apps
 Base: [[class_ramen_extendable]]
 
+### activated
+
+*Syntax and default parameters:*
+
+``` python
+obj.activated(what,state=True)
+```
+
+
+### get
+
+*Syntax and default parameters:*
+
+``` python
+obj.get(what,attr=None)
+```
+
+
 ### init
 
 *Syntax and default parameters:*

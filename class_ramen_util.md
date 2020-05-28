@@ -1,5 +1,14 @@
 # ramen_util
 
+### capcap
+
+*Syntax and default parameters:*
+
+``` python
+obj.capcap(title)
+```
+
+
 ### character
 
 *Syntax and default parameters:*
@@ -85,6 +94,15 @@ Return file list from `persisten.files`
 * return files inside 'gui/' and 'img/' which has 'bar' in filename(including his path), and end with 'png'
 * ramen's framework work best with namespaces in mind.
 
+### gain
+
+*Syntax and default parameters:*
+
+``` python
+obj.gain(m,src,ret=False)
+```
+
+
 ### getdir
 
 *Syntax and default parameters:*
@@ -109,6 +127,15 @@ obj.hline(size,color=#fff)
 
 ``` python
 obj.img_hover(img,hover_color=None,size=(100, 100))
+```
+
+
+### imgexpo
+
+*Syntax and default parameters:*
+
+``` python
+obj.imgexpo(tag=None,what=size)
 ```
 
 
@@ -139,12 +166,12 @@ obj.json_write(file,data)
 ```
 
 
-### labelcallback
+### label_callback
 
 *Syntax and default parameters:*
 
 ``` python
-obj.labelcallback(name,abnormal)
+obj.label_callback(name,abnormal)
 ```
 
 
@@ -203,6 +230,15 @@ obj.npc(npc_id,what)
 ```
 
 
+### pay
+
+*Syntax and default parameters:*
+
+``` python
+obj.pay(m,src,ret=False)
+```
+
+
 ### random_color
 
 *Syntax and default parameters:*
@@ -212,6 +248,15 @@ obj.random_color(lo=0,hi=255)
 ```
 
 Return random hex Color
+
+### random_files
+
+*Syntax and default parameters:*
+
+``` python
+obj.random_files(dir=False,key=False,ext=(u'.webp', u'.png', u'.jpg'))
+```
+
 
 ### random_int
 
@@ -288,7 +333,7 @@ label rita:
         rita "Let's chat!"
         mc "Ok!"
         return
-        
+
 ```
 
 #### Using Json file
@@ -297,7 +342,7 @@ label rita:
 $ ramu.talk('rita','chat','json')
 ```
 
-* file chat.json must on rita npc's path, 
+* file chat.json must on rita npc's path,
 * `rita.json` must return that file
 * if no prefix suplied, the line will be randomize
 * In pairing. First Sayer is NPC, followed by MC. '' are muted.

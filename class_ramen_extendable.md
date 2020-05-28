@@ -10,6 +10,15 @@ obj = ramen_extendable(id=None,**kwargs)
 
 ramen_object extended with `id` and `dir`, and can be chained with `init`
 
+### exist
+
+*Syntax and default parameters:*
+
+``` python
+obj.exist(what,key)
+```
+
+
 ### extend
 
 *Syntax and default parameters:*
@@ -19,6 +28,15 @@ obj.extend()
 ```
 
 extend the ramen_object to the directory
+
+### reinit
+
+*Syntax and default parameters:*
+
+``` python
+obj.reinit()
+```
+
 
 ### ro_register
 

@@ -8,13 +8,19 @@ File: ramen/000-labels.rpy
  * ramen_newgame
  * after_load
 
+### 300-plugins
+
+File: ramen/300-plugins.rpy
+
+ * e.title.title()
+
 ### 301-function
 
 File: ramen/301-function.rpy
 
  * rita
  * .onphone_chat
- * = kwargs['npc_id'] + '.'+kwargs['prefix']+'_' + kwargs['what']
+ * = kwargs['npc_id'] + '.' + \
  * = kwargs['npc_id'] + '_' + kwargs['what']
  * = kwargs['what']
  * = kwargs['what']
@@ -27,13 +33,63 @@ File: /script.rpy
  * .menus
  * .after
 
+### money
+
+File: smartphone/money/money.rpy
+
+ * 'Bank'
+ * 'Cash'
+
+### sms
+
+File: smartphone/msg/sms.rpy
+
+ * msg.sender
+ * "Reply"
+ * msg.sender
+ * "Reply"
+
+### dummy
+
+File: test/dummy/dummy.rpy
+
+ * = 'dummy_start'
+ * dummy_start
+ * dummy_realstart
+
 ### test
 
-File: test/test.rpy
+File: test/e1/test.rpy
 
  * ramen_test
- * joan_cobatel
- * joan_cobatel2
+ * testmenu
+ * .test_mainmenu
+ * .test_scenecond
+ * .test_modal
+ * .test_telephony
+ * .test_inventory
+ * .test_after
+ * test
+ * .themap
+ * .floor2
+ * .red
+ * .exit
+ * blue
+ * joan_somechat
+
+### test2
+
+File: test/e2/test2.rpy
+
+ * rina_qna
+ * rina_expression
+
+### hoshi
+
+File: test/e3/hoshi.rpy
+
+ * (!)label='hoshi_dressup'
+ * hoshi_dressup
 
 ---
 

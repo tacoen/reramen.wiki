@@ -3,8 +3,12 @@
 
 | file | list |
 | ---- | ---- |
+| dev/console.rpy | _console is _default<br>_console_backdrop<br>_console_vscrollbar is _vscrollbar<br>_console_text is _default<br>_console_input is _default<br>_console_prompt is _console_text<br>_console_input_text is _console_text<br>_console_history is _default<br>_console_history_item is _default<br>_console_command is _default<br>_console_command_text is _console_text<br>_console_result is _default<br>_console_result_text is _console_text<br>_console_error_text is _console_text<br>_console_trace is _default<br>_console_trace_text is _default<br>_console_trace_var is _console_trace_text<br>_console_trace_value is _console_trace_text |
 | plugins/hud/inventory-screen.rpy | inventory_detail_text<br>inventory_detail_label_text<br>inventory_action_button is button<br>inventory_action_button_text is ramen_gui |
 | plugins/hud/shortcut.rpy | shortcut_icon is ramen_icon<br>shortcut_icon_text is ramen_icon_text<br>shortcut_button is button<br>shortcut_button_text is ramen_gui |
+| ramen/300-plugins.rpy | episode_detail_text |
+| smartphone/msg/sms.rpy | sms_text is ramen_tex<br>sms_button is button<br>sms_button_text is sms_text<br>sms_reply_button is sms_button<br>sms_reply_button_text is sms_button_text<br>sms_label_text is ramen_tex<br>sms_reply_label<br>sms_reply_label_text is ramen_tex |
+| theme/_define.rpy | style['ramen_button_text'].color).opacity(.7)<br>style['ramen_button_text'].color).opacity(1)<br>style['ramen_button_text'].color).opacity(.7)<br>style['ramen_button_text'].color).opacity(.2) |
 | theme/element/about.rpy | 'theme_credit'<br>theme_credit is default<br>theme_credit_text<br>about_text is ramen_gui<br>about_label is ramen_label<br>about_label_text is ramen_label_text |
 | theme/element/common.rpy | skip_frame is empty<br>skip_text is ramen_gui<br>skip_triangle is ramen_icon_text |
 | theme/element/files.rpy | page_label is ramen_label<br>page_label_text is ramen_label_text<br>page_button_text is ramen_gui<br>page_label<br>page_label_text<br>page_button<br>page_button_text is ramen_gui<br>page_arrow is ramen_icon<br>page_arrow_text is ramen_icon_text<br>slot_button<br>slot_button_text is ramen_gui<br>slot_time_text is slot_button_text<br>slot_name_text is slot_button_text |

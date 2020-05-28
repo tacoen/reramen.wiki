@@ -28,6 +28,15 @@ obj.init(id=None,**kwargs)
 ```
 
 
+### reinit
+
+*Syntax and default parameters:*
+
+``` python
+obj.reinit()
+```
+
+
 ### relation
 
 *Syntax and default parameters:*

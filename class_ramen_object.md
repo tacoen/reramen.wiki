@@ -29,6 +29,15 @@ obj._set(key,value)
 ```
 
 
+### find
+
+*Syntax and default parameters:*
+
+``` python
+obj.find(file,ext=(u'.webp', u'.png', u'.jpg'))
+```
+
+
 ### init
 
 *Syntax and default parameters:*

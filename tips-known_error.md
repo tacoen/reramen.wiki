@@ -18,6 +18,8 @@ When encounter reload error:
 
 It's because `storage` object wasn't recorded at savelog, savelog shown NoneType.
 
+It's only happened when config.develop = True.
+
 ### Work arround:
 
 ``` python

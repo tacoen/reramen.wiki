@@ -25,7 +25,7 @@ Provide callback function for `phone_hangup`.
 *Syntax and default parameters:*
 
 ``` python
-obj.incoming(npc_id,what=None,type=label,prefix=False,side=oncall,transform=<ATL Transform 53e4cb0 (u'game/theme/transform.rpy', 58)>)
+obj.incoming(npc_id,what=None,type=label,prefix=False,side=oncall,transform=<ATL Transform 4cad6b0 (u'game/ramen/000-common.rpy', 30)>)
 ```
 
 See: phonecall.talk
@@ -53,7 +53,7 @@ $ phonecall.outcoming('rita','chat')
 *Syntax and default parameters:*
 
 ``` python
-obj.talk(npc_id,what=None,type=label,prefix=False,side=oncall,transform=<ATL Transform 53e4cb0 (u'game/theme/transform.rpy', 58)>)
+obj.talk(npc_id,what=None,type=label,prefix=False,side=oncall,transform=<ATL Transform 4cad6b0 (u'game/ramen/000-common.rpy', 30)>)
 ```
 
 ``` python
