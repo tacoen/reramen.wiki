@@ -20,10 +20,6 @@ File: ramen/301-function.rpy
 
  * rita
  * .onphone_chat
- * = kwargs['npc_id'] + '.' + \
- * = kwargs['npc_id'] + '_' + kwargs['what']
- * = kwargs['what']
- * = kwargs['what']
 
 ### script
 
@@ -53,7 +49,6 @@ File: smartphone/msg/sms.rpy
 
 File: test/dummy/dummy.rpy
 
- * = 'dummy_start'
  * dummy_start
  * dummy_realstart
 
@@ -88,7 +83,6 @@ File: test/e2/test2.rpy
 
 File: test/e3/hoshi.rpy
 
- * (!)label='hoshi_dressup'
  * hoshi_dressup
 
 ---

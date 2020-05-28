@@ -54,7 +54,6 @@ File: plugins/hud/ingame-hud.rpy
 File: plugins/hud/inventory-screen.rpy
 
  * inventory_storage()
- * inventory_ui(inv, size=(880, 480), align=(0.5, 0.5), name='inventory_ui')
  * inventory_hbox(what, value)
  * inventory_detail(inv, item, size, align)
  * inventory_grid(inv, size, align)
@@ -133,7 +132,6 @@ File: theme/element/choice.rpy
 
 File: theme/element/common.rpy
 
- * tooltip(msg, adjust=(0, 0))
  * skip_indicator()
 
 ### confirm
@@ -149,12 +147,6 @@ File: theme/element/files.rpy
  * save()
  * load()
  * file_slots(title)
-
-### game-menu
-
-File: theme/element/game-menu.rpy
-
- * game_menu(title, scroll=None, yinitial=0.0)
 
 ### help
 
@@ -197,27 +189,23 @@ File: theme/element/modals.rpy
  * modal(screenname, **kwargs)
  * modal_display(**kwargs)
  * modal_input(**kwargs)
- * confirm(message, yes_action, no_action, timeout=None)
 
 ### navigation
 
 File: theme/element/navigation.rpy
 
- * navigation_hbox(text, action, icon=None)
  * navigation()
 
 ### notify
 
 File: theme/element/notify.rpy
 
- * notify_ico(message, icon='alert')
  * notify(message)
 
 ### nvl
 
 File: theme/element/nvl.rpy
 
- * nvl(dialogue, items=None)
  * nvl_dialogue(dialogue)
 
 ### preferences
@@ -238,12 +226,6 @@ File: theme/element/quickmenu.rpy
 File: theme/element/say.rpy
 
  * say(who, what)
-
-### screens
-
-File: theme/screens.rpy
-
- * hbox_line(what,value,field_width=180,fa=0.0,va=1.0)
 
 ---
 

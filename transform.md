@@ -1,28 +1,14 @@
 
 # Transform
 
-### phone-call
-
-File: plugins/phonecall/phone-call.rpy
-
- * (!)transform=ramen_lb)
- * (!)transform=ramen_lb)
-
 ### 000-common
 
 File: ramen/000-common.rpy
 
- * FadeInterval(ms=1.0)
  * delayed_blink(delay, cycle)
  * ramen_lb
  * ramen_center
  * dba
-
-### 200-npc
-
-File: ramen/200-npc.rpy
-
- * Expression(who, npc_expression, pos=(0,0))
 
 ### notify
 
