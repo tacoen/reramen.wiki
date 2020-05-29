@@ -1,45 +1,6 @@
 
 # Screen
 
-### console
-
-File: dev/console.rpy
-
- * _console
-
-### etc
-
-File: dev/etc.rpy
-
- * showimg(img)
- * rdsa_tools_icons()
-
-### mdmaker
-
-File: dev/mdmaker.rpy
-
- * rdsa_tools_md()
-
-### plugins-index
-
-File: dev/plugins-index.rpy
-
- * rdsa_tools_plugins()
- * hbox_line(field, value)
-
-### screen
-
-File: dev/screen.rpy
-
- * ramen_dev_screen()
- * rds_win(obj, obj_type)
- * rds_getasset(obj_type, obj)
- * rds_dictparam(asset)
- * rds_side(obj_type)
- * rds_side_menuitem(t, obj_type)
- * rds_obj_child(obj_type)
- * rds_topbar(title)
-
 ### ingame-hud
 
 File: plugins/hud/ingame-hud.rpy
@@ -64,6 +25,44 @@ File: plugins/hud/shortcut.rpy
 
  * action_shortcut(shortcuts)
  * shortcut(text, action, icon)
+
+### console
+
+File: plugins/rds/console.rpy
+
+ * _console
+
+### etc
+
+File: plugins/rds/etc.rpy
+
+ * showimg(img)
+ * rdsa_tools_icons()
+
+### mdmaker
+
+File: plugins/rds/mdmaker.rpy
+
+ * rdsa_tools_md()
+
+### plugins-index
+
+File: plugins/rds/plugins-index.rpy
+
+ * rdsa_tools_plugins()
+
+### screen
+
+File: plugins/rds/screen.rpy
+
+ * ramen_dev_screen()
+ * rds_win(obj, obj_type)
+ * rds_getasset(obj_type, obj)
+ * rds_dictparam(asset)
+ * rds_side(obj_type)
+ * rds_side_menuitem(t, obj_type)
+ * rds_obj_child(obj_type)
+ * rds_topbar(title)
 
 ### 200-scene-map
 

@@ -12,7 +12,7 @@ Ramen init level inspection
 | -300 | python | /define.rpy<br>ramen/__define.rpy |
 | -299 | python | ramen/300-plugins.rpy<br>theme/function.rpy |
 | -299 | renpy | ramen/000-common.rpy |
-| -290 | python | dev/_define.rpy<br>plugins/appcontainer/accpontainer.rpy<br>theme/_define.rpy |
+| -290 | python | plugins/appcontainer/accpontainer.rpy<br>plugins/rds/_define.rpy<br>theme/_define.rpy |
 | -202 | python | theme/icons/icons.rpy |
 | -201 | python | ramen/200-events.rpy<br>ramen/200-scene-map.rpy |
 | -200 | python | ramen/200-inventory.rpy<br>ramen/200-item.rpy<br>ramen/200-npc.rpy<br>ramen/200-scene.rpy<br>smartphone/msg/sms.rpy<br>theme/_define.rpy<br>theme/sound.rpy |
@@ -20,8 +20,8 @@ Ramen init level inspection
 | -190 | python | smartphone/smartphone.rpy |
 | -101 | python | plugins/phonecall/phone-call.rpy |
 | -100 | python | ramen/__define.rpy |
-| -80 | python | dev/mdmaker.rpy |
-| -79 | python | dev/_define.rpy |
+| -80 | python | plugins/rds/mdmaker.rpy |
+| -79 | python | plugins/rds/_define.rpy |
 | -20 | python | smartphone/money/money.rpy<br>smartphone/msg/sms.rpy<br>smartphone/relation/relation_define.rpy<br>smartphone/task/taskme.rpy |
 | -12 | python | plugins/hud/inventory-screen.rpy |
 | -11 | python | plugins/hud/_define.rpy |
@@ -30,10 +30,10 @@ Ramen init level inspection
 | -9 | renpy | smartphone/smartphone.rpy |
 | -5 | python | theme/renpy.rpy |
 | -2 | python | /define.rpy<br>test/e1/test.rpy |
-| -2 | renpy | dev/mdmaker.rpy<br>theme/gui.rpy |
+| -2 | renpy | plugins/rds/mdmaker.rpy<br>theme/gui.rpy |
 | -1 | python | ramen/300-plugins.rpy |
 | -1 | renpy | plugins/phonecall/phone-call.rpy<br>theme/element/common.rpy |
-| 0 | python | dev/etc.rpy<br>dev/screen.rpy<br>plugins/hud/ingame-hud.rpy<br>ramen/000-ramen-build.rpy<br>test/dummy/dummy.rpy<br>test/e1/vending/item.rpy<br>test/e2/test2.rpy<br>test/e3/hoshi.rpy<br>theme/element/modals.rpy<br>theme/element/notify.rpy<br>theme/element/quickmenu.rpy<br>theme/element/say.rpy<br>theme/gui.rpy |
+| 0 | python | plugins/hud/ingame-hud.rpy<br>plugins/rds/etc.rpy<br>plugins/rds/screen.rpy<br>ramen/000-ramen-build.rpy<br>test/dummy/dummy.rpy<br>test/e1/vending/item.rpy<br>test/e2/test2.rpy<br>test/e3/hoshi.rpy<br>theme/element/modals.rpy<br>theme/element/notify.rpy<br>theme/element/quickmenu.rpy<br>theme/element/say.rpy<br>theme/gui.rpy |
 
 
 ---

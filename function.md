@@ -13,7 +13,7 @@ File: `plugins/hud/shortcut.rpy`
 ---
 
 ## collector
-File: `dev/_define.rpy`
+File: `plugins/rds/_define.rpy`
 
 ---
 
@@ -121,7 +121,7 @@ File: `ramen/300-plugins.rpy`
 ---
 
 ## rtextformat
-File: `dev/_define.rpy`
+File: `plugins/rds/_define.rpy`
 
 ---
 
@@ -131,7 +131,7 @@ File: `ramen/200-scene-map.rpy`
 ---
 
 ## showimg
-File: `dev/etc.rpy`
+File: `plugins/rds/etc.rpy`
 
 ---
 
