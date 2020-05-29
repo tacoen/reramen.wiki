@@ -89,8 +89,8 @@ label start:
 * `npc` and `player` use character store module
 
 
-Generated Time: 05/29/20 22:55:38
+Generated Time: 05/29/20 22:57:11
 
-<small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.
+<small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 
-Made with [[Ren'Py 7.3.5.606|https://www.renpy.org/]]</small>
+Made with [[Ren'Py 7.3.5.606|https://www.renpy.org/]]
