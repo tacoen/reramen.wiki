@@ -36,6 +36,8 @@ Ramen init level inspection
 | 0 | python | plugins/hud/ingame-hud.rpy<br>plugins/rds/etc.rpy<br>plugins/rds/screen.rpy<br>ramen/000-ramen-build.rpy<br>test/dummy/dummy.rpy<br>test/e1/vending/item.rpy<br>test/e2/test2.rpy<br>test/e3/hoshi.rpy<br>theme/element/modals.rpy<br>theme/element/notify.rpy<br>theme/element/quickmenu.rpy<br>theme/element/say.rpy<br>theme/gui.rpy |
 
 
-Generated Time: 05/29/20 22:51:47
+Generated Time: 05/29/20 22:55:38
 
-<small>Made with [[Ren'Py 7.3.5.606|https://www.renpy.org/]] -- This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}.</small>
+<small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.
+
+Made with [[Ren'Py 7.3.5.606|https://www.renpy.org/]]</small>

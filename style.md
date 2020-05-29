@@ -29,6 +29,8 @@
 | theme/element/say.rpy | window is default<br>namebox is default<br>namebox_label is say_label<br>window<br>namebox<br>say_label<br>say_dialogue<br>say_thought is say_dialogue |
 
 
-Generated Time: 05/29/20 22:51:47
+Generated Time: 05/29/20 22:55:38
 
-<small>Made with [[Ren'Py 7.3.5.606|https://www.renpy.org/]] -- This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}.</small>
+<small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.
+
+Made with [[Ren'Py 7.3.5.606|https://www.renpy.org/]]</small>
