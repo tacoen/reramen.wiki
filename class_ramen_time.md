@@ -66,6 +66,15 @@ obj.populate()
 ```
 
 
+### sethour
+
+*Syntax and default parameters:*
+
+``` python
+obj.sethour(h)
+```
+
+
 ### word
 
 *Syntax and default parameters:*

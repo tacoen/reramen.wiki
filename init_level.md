@@ -32,7 +32,7 @@ Ramen init level inspection
 | -2 | python | /define.rpy<br>test/e1/test.rpy |
 | -2 | renpy | plugins/rds/mdmaker.rpy<br>theme/gui.rpy |
 | -1 | python | ramen/300-plugins.rpy |
-| -1 | renpy | plugins/phonecall/phone-call.rpy<br>theme/element/common.rpy |
+| -1 | renpy | /define.rpy<br>plugins/phonecall/phone-call.rpy<br>theme/element/common.rpy |
 | 0 | python | plugins/hud/ingame-hud.rpy<br>plugins/rds/etc.rpy<br>plugins/rds/screen.rpy<br>ramen/000-ramen-build.rpy<br>test/dummy/dummy.rpy<br>test/e1/vending/item.rpy<br>test/e2/test2.rpy<br>test/e3/hoshi.rpy<br>theme/element/modals.rpy<br>theme/element/notify.rpy<br>theme/element/quickmenu.rpy<br>theme/element/say.rpy<br>theme/gui.rpy |
 
 

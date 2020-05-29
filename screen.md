@@ -126,6 +126,7 @@ File: theme/element/about.rpy
 File: theme/element/choice.rpy
 
  * choice(items)
+ * vchoice(items)
 
 ### common
 

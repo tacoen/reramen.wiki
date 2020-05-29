@@ -46,6 +46,15 @@ obj.ezfile2(file,default=<Color #00001199>,ext=(u'.webp', u'.png', u'.jpg'))
 ```
 
 
+### ezfind
+
+*Syntax and default parameters:*
+
+``` python
+obj.ezfind(file,path=None,ext=(u'.webp', u'.png', u'.jpg'))
+```
+
+
 ### file_info
 
 *Syntax and default parameters:*
@@ -190,6 +199,15 @@ obj.limits(value)
 
 ``` python
 obj.makeobj(args,**kwargs)
+```
+
+
+### menuof
+
+*Syntax and default parameters:*
+
+``` python
+obj.menuof(label,screen=choice,exitword=Done,void=None,**condition)
 ```
 
 
