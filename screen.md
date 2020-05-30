@@ -68,9 +68,8 @@ File: plugins/rds/screen.rpy
 
 File: ramen/200-scene-map.rpy
 
- * scene_baseimg(obj,scene_img)
+ * scene_baseimg(obj, scene_img)
  * scene_map()
- * scene_overlay(img)
 
 ### 300-plugins
 
@@ -227,7 +226,13 @@ File: theme/element/say.rpy
 
  * say(who, what)
 
-Generated Time: 05/29/20 22:57:10
+### screens
+
+File: theme/screens.rpy
+
+ * scene_overlay(img)
+
+Generated Time: 05/30/20 11:47:08
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

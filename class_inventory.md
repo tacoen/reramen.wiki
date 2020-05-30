@@ -96,7 +96,7 @@ res = pocket.use('coke', True)
 > [ 'fakecola consumed', True, False, ('energy',3) ]
 ```
 
-Generated Time: 05/29/20 22:57:10
+Generated Time: 05/29/20 22:59:09
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

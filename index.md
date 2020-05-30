@@ -28,7 +28,7 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
  * [[Ramen Framework|info-ramen]]
 
 
-Generated Time: 05/29/20 22:57:11
+Generated Time: 05/30/20 11:47:08
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

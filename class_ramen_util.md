@@ -33,27 +33,52 @@ obj.cycle(current,array)
 *Syntax and default parameters:*
 
 ``` python
-obj.ezfile(file,ext=(u'.webp', u'.png', u'.jpg'))
+obj.ezfile(file,nonevalue=None,ext=(u'.webp', u'.png', u'.jpg'))
 ```
 
-
-### ezfile2
-
-*Syntax and default parameters:*
+Get [file] within [ext] selection or return nonevalue
 
 ``` python
-obj.ezfile2(file,default=<Color #00001199>,ext=(u'.webp', u'.png', u'.jpg'))
+obj.ezfile( "some/body", Color("#999"))
 ```
 
+* Search for `some/body` ('.webp', '.png', '.jpg')
+* if `some/body` not loadable, return Color("#999")
+* by default extension to search is `pe.ext_img`
+
+#### File Extension:
+
+* pe.ext_img = ('.webp', '.png', '.jpg')
+* pe.ext_txt = ('.json', '.txt')
+* pe.ext_snd = ('.ogg', '.mp3', '.wav')
 
 ### ezfind
 
 *Syntax and default parameters:*
 
 ``` python
-obj.ezfind(file,path=None,ext=(u'.webp', u'.png', u'.jpg'))
+obj.ezfind(file,ext=image,path=None)
 ```
 
+``` python
+ramu.ezfind('theme_song','sound')
+```
+
+Search for 'theme_song' ('.ogg', '.mp3', '.wav') in sortorder:
+* path
+* pe.title_path
+* pe.theme_path+'audio/'
+* pe.audio_path
+
+``` python
+ramu.ezfind('game','image')
+```
+
+Search for 'game' ('.webp', '.png', '.jpg') in sortorder:
+* path
+* pe.title_path
+* pe.theme_path+'gui/'
+* pe.image_path
 
 ### file_info
 
@@ -308,7 +333,7 @@ obj.safestr(name)
 *Syntax and default parameters:*
 
 ``` python
-obj.sfx(file,path=None,ext=(u'.ogg', u'.mp3', u'.wav'),**kwargs)
+obj.sfx(file,path=None,channel=sound,**kwargs)
 ```
 
 
@@ -385,7 +410,7 @@ obj.uid()
 
 Return Next Unique id for object creations.
 
-Generated Time: 05/29/20 22:57:10
+Generated Time: 05/30/20 11:47:08
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 
