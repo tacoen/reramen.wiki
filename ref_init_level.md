@@ -2,6 +2,19 @@
 
 Ramen init level inspection
 
+### Summaries
+
+| level | state |
+| --- | --- |
+| < -300 | modules, pre-ramen definition
+| < -200 | ramen
+| < -100 | ramen
+| < -10  | ramen
+| < -1  | ramen
+| 0 | game
+
+### Levels
+
 | level | code | file |
 | ---- | ---- | ---- |
 | -305 | python | ramen/305-module.rpy<br>theme/renpy.rpy |
@@ -36,7 +49,9 @@ Ramen init level inspection
 | 0 | python | plugins/hud/ingame-hud.rpy<br>plugins/rds/etc.rpy<br>plugins/rds/screen.rpy<br>ramen/000-ramen-build.rpy<br>test/dummy/dummy.rpy<br>test/e1/vending/item.rpy<br>test/e2/test2.rpy<br>test/e3/hoshi.rpy<br>theme/element/modals.rpy<br>theme/element/notify.rpy<br>theme/element/quickmenu.rpy<br>theme/element/say.rpy<br>theme/gui.rpy |
 
 
-Generated Time: 05/30/20 11:47:08
+---
+
+Generated Time: 05/30/20 14:21:15
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

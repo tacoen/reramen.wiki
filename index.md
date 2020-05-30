@@ -5,12 +5,12 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 ## Reference:
 
  * [[Class Index|class_index]]
- * [[Functions|function]]
- * [[Screens|screen]]
- * [[Styles|style]]
- * [[Labels|label]]
- * [[Transform|transform]]
- * [[Init level|init_level]]
+ * [[Non Class Functions|ref_nonclassfunction]]
+ * [[Screens|ref_screen]]
+ * [[Styles|ref_style]]
+ * [[Labels|ref_label]]
+ * [[Transform|ref_transform]]
+ * [[Init level|ref_init_level]]
 
 ## Tips
 
@@ -28,7 +28,9 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
  * [[Ramen Framework|info-ramen]]
 
 
-Generated Time: 05/30/20 11:47:08
+---
+
+Generated Time: 05/30/20 14:21:15
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 
