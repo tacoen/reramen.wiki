@@ -109,7 +109,7 @@ obj.way(key,value=None)
 
 ---
 
-Generated Time: 05/30/20 14:21:15
+Generated Time: 05/30/20 17:58:57
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

@@ -5,7 +5,7 @@
 *Syntax and default parameters:*
 
 ``` python
-obj.button(color,border=<renpy.display.imagelike.Borders object at 0x04F791F0>,black=False)
+obj.button(color,border=<renpy.display.imagelike.Borders object at 0x034EA7F0>,black=False)
 ```
 
 
@@ -14,7 +14,7 @@ obj.button(color,border=<renpy.display.imagelike.Borders object at 0x04F791F0>,b
 *Syntax and default parameters:*
 
 ``` python
-obj.button_frame(color,border=<renpy.display.imagelike.Borders object at 0x04F79E50>,flip=False)
+obj.button_frame(color,border=<renpy.display.imagelike.Borders object at 0x048B7090>,flip=False)
 ```
 
 
@@ -47,7 +47,7 @@ obj.metro_pad(x)
 
 ---
 
-Generated Time: 05/30/20 14:21:15
+Generated Time: 05/30/20 17:58:57
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 
