@@ -18,7 +18,7 @@ Ramen init level inspection
 | level | code | file |
 | ---- | ---- | ---- |
 |-305|python|ramen/305-module.rpy<br>theme/renpy.rpy|
-|-304|python|ramen/__define.rpy|
+|-304|python|/define.rpy|
 |-303|python|ramen/303-ramen.rpy in character<br>ramen/303-ramen.rpy in ramen<br>ramen/303-ramen.rpy|
 |-302|python|ramen/__define.rpy|
 |-301|python|ramen/301-function.rpy<br>ramen/301-time.rpy|
@@ -37,7 +37,7 @@ Ramen init level inspection
 |-79|python|plugins/rds/_define.rpy|
 |-20|python|smartphone/money/money.rpy<br>smartphone/msg/sms.rpy<br>smartphone/relation/relation_define.rpy<br>smartphone/task/taskme.rpy|
 |-12|python|plugins/hud/inventory-screen.rpy|
-|-11|python|plugins/hud/_define.rpy|
+|-11|python|plugins/hud/_define.rpy<br>theme/screens.rpy|
 |-10|python|plugins/hud/ingame-hud.rpy<br>plugins/hud/shortcut.rpy|
 |-10|renpy|theme/transition.rpy|
 |-9|renpy|smartphone/smartphone.rpy|
@@ -45,13 +45,13 @@ Ramen init level inspection
 |-2|python|/define.rpy<br>test/e1/test.rpy|
 |-2|renpy|plugins/rds/mdmaker.rpy<br>theme/gui.rpy|
 |-1|python|ramen/300-plugins.rpy|
-|-1|renpy|/define.rpy<br>plugins/phonecall/phone-call.rpy<br>theme/element/common.rpy|
+|-1|renpy|plugins/phonecall/phone-call.rpy<br>theme/element/common.rpy|
 |0|python|plugins/hud/ingame-hud.rpy<br>plugins/rds/etc.rpy<br>plugins/rds/screen.rpy<br>ramen/000-ramen-build.rpy<br>test/dummy/dummy.rpy<br>test/e1/vending/item.rpy<br>test/e2/test2.rpy<br>test/e3/hoshi.rpy<br>theme/element/modals.rpy<br>theme/element/notify.rpy<br>theme/element/quickmenu.rpy<br>theme/element/say.rpy<br>theme/gui.rpy|
 
 
 ---
 
-Generated Time: 05/30/20 18:16:34
+Generated Time: 06/01/20 10:23:07
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

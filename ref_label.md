@@ -32,15 +32,15 @@ test/e1/test.rpy
 ramen/000-labels.rpy 
     ramen_newgame
 
+test/e1/test.rpy 
+    ramen_test
+
 test/e2/test2.rpy 
     rina_expression
     rina_qna
 
 script.rpy 
     start
-
-ramen/200-scene-map.rpy 
-    +--- over (start.over)
 
 test/e1/test.rpy 
     test
@@ -60,7 +60,7 @@ test/e1/test.rpy
 
 ---
 
-Generated Time: 05/30/20 18:16:34
+Generated Time: 06/01/20 10:23:07
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

@@ -12,7 +12,7 @@ In Chapter I/Main Game
 
 ``` python
 
-    place = ramen_scene('place')
+	place = ramen_scene('place')
 	rina = ramen_npc('rina')
 
 ```
