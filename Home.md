@@ -21,13 +21,13 @@ Function, Scene, and npc pose/sprite added in Chapter II
 
 ``` python
 
-    register_plugins(
-        type='episodes',
-        title="Extending Demo",
-        build=True,
-    )
+	register_plugins(
+		type='episodes',
+		title="Extending Demo",
+		build=True,
+	)
 
-	place.extend
+	place.extend()
 	rina.extend()
 	
 ```
