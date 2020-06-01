@@ -24,7 +24,7 @@ Function, Scene, and npc pose/sprite added in Chapter II
         build=True,
     )
 
-    place.extend
+	place.extend
 	rina.extend()
 	
 ```
