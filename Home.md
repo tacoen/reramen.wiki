@@ -3,8 +3,8 @@
 Renpy According Me, a modular approach.
 It is renpy framework to help you creating of visual novel game.
 
-* [[Function/Class||index]]
-* [[Ramen and Store Module||info-ramen]]
+* [[Function/Class|index]]
+* [[Ramen Framework|info-ramen]] and [[Store Module|info-storemodule]]
 
 ## Modular Approach
 
