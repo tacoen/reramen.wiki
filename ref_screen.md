@@ -1,6 +1,17 @@
 
 # Screen
 
+### atm-def
+
+File: plugins/atm/atm-def.rpy
+
+ * atm_screen(dir)
+ * atm_payment
+ * atm_withdrawn
+ * atm_takeout
+ * atm_mainmenu
+ * atm_face(dir)
+
 ### ingame-hud
 
 File: plugins/hud/ingame-hud.rpy
@@ -10,21 +21,28 @@ File: plugins/hud/ingame-hud.rpy
  * hud_time()
  * hud_bar()
 
+### shortcut
+
+File: plugins/hud/shortcut.rpy
+
+ * shortcut(text, action, icon, reverse)
+
 ### inventory-screen
 
-File: plugins/hud/inventory-screen.rpy
+File: plugins/inventory/inventory-screen.rpy
 
  * inventory_storage()
  * inventory_hbox(what, value)
  * inventory_detail(inv, item, size, align)
  * inventory_grid(inv, size, align)
 
-### shortcut
+### shop-screen
 
-File: plugins/hud/shortcut.rpy
+File: plugins/inventory/shop-screen.rpy
 
- * action_shortcut(shortcuts)
- * shortcut(text, action, icon)
+ * shop_face(name, inv, size, align, background, counting)
+ * shop_cartview(inv, name, size)
+ * shop_detail(inv, item, size, align, counting)
 
 ### console
 
@@ -68,6 +86,7 @@ File: plugins/rds/screen.rpy
 
 File: ramen/200-scene-map.rpy
 
+ * scene_ezmap(buttons)
  * scene_baseimg(obj, scene_img)
  * scene_map()
 
@@ -92,6 +111,12 @@ File: smartphone/msg/sms.rpy
  * smphone_apps_sms_list(app, var, page)
  * smphone_apps_sms_reply(app, var, page)
  * smphone_apps_sms_view(app, var, page)
+
+### news
+
+File: smartphone/news/news.rpy
+
+ * smphone_apps_news(var, page)
 
 ### relation_define
 
@@ -230,11 +255,12 @@ File: theme/element/say.rpy
 
 File: theme/screens.rpy
 
+ * show_image(img)
  * scene_overlay(imgs)
 
 ---
 
-Generated Time: 06/01/20 10:23:23
+Generated Time: 06/25/20 22:35:01
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

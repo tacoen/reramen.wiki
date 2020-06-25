@@ -39,7 +39,7 @@ test/e2/test2.rpy
     rina_expression
     rina_qna
 
-script.rpy 
+ramen/301-time.rpy 
     start
 
 test/e1/test.rpy 
@@ -56,11 +56,14 @@ test/e1/test.rpy
     +--- test_scenecond (testmenu.test_scenecond)
     +--- test_telephony (testmenu.test_telephony)
 
+ramen/000-labels.rpy 
+    theend
+
 ```
 
 ---
 
-Generated Time: 06/01/20 10:23:23
+Generated Time: 06/25/20 22:35:01
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

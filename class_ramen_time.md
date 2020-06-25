@@ -17,7 +17,7 @@ obj = ramen_time(y=2020,m=1,d=18,h=13,min=0)
 *Syntax and default parameters:*
 
 ``` python
-obj.adv(a=1,block=False)
+obj.adv(a=1,block=False,ret=True)
 ```
 
 
@@ -39,6 +39,15 @@ obj.cond(word=True)
 ```
 
 
+### dayplay
+
+*Syntax and default parameters:*
+
+``` python
+obj.dayplay()
+```
+
+
 ### ico
 
 *Syntax and default parameters:*
@@ -53,16 +62,16 @@ obj.ico(word=True)
 *Syntax and default parameters:*
 
 ``` python
-obj.nextday(a=8,block=False)
+obj.nextday(a=8,block=True)
 ```
 
 
-### populate
+### seed
 
 *Syntax and default parameters:*
 
 ``` python
-obj.populate()
+obj.seed(what=None)
 ```
 
 
@@ -86,7 +95,7 @@ obj.word(word=True)
 
 ---
 
-Generated Time: 06/01/20 10:23:23
+Generated Time: 06/25/20 22:35:01
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

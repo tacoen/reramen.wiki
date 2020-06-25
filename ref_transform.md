@@ -1,10 +1,26 @@
 
 # Transform
 
+### shortcut
+
+File: plugins/hud/shortcut.rpy
+
+ * shader
+
+### shop-screen
+
+File: plugins/inventory/shop-screen.rpy
+
+ * item_detail
+
 ### 000-common
 
 File: ramen/000-common.rpy
 
+ * basic_anim
+ * xflip
+ * xa(a)
+ * hit_anim
  * delayed_blink(delay, cycle)
  * ramen_lb
  * ramen_center
@@ -18,7 +34,7 @@ File: theme/element/notify.rpy
 
 ---
 
-Generated Time: 06/01/20 10:23:23
+Generated Time: 06/25/20 22:35:01
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

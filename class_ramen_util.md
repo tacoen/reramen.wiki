@@ -28,6 +28,15 @@ obj.character(id,name=None,**kwargs)
 
 Define character
 
+### create_items
+
+*Syntax and default parameters:*
+
+``` python
+obj.create_items(key,**kwargs)
+```
+
+
 ### cycle
 
 *Syntax and default parameters:*
@@ -100,10 +109,10 @@ obj.file_info(file)
 Get and extract the file information of the file as dict.
 
 ``` python:
-    info = ramu.file_info("e:/yourproject/game/npc/girls_of_90/alpha/lucy smile.png")
+    info = ramu.file_info("e:/yourproject/game/npc/girls_of_90/alpha/lucy smile.webp")
 ```
 
-* info.file = lucy smile.png
+* info.file = lucy smile.webp
 * info.name = lucy smile
 * info.ext = png
 * info.dir = npc/girl_of_90
@@ -154,6 +163,16 @@ obj.gain(m,src,ret=False)
 obj.getdir()
 ```
 
+
+### globalcheck
+
+*Syntax and default parameters:*
+
+``` python
+obj.globalcheck(what)
+```
+
+Check where if [what] is in globals. Sometimes [what] retrieve from multipersistent, this to check whenever [what] came from this game or not.
 
 ### hline
 
@@ -206,6 +225,15 @@ obj.json_file(file)
 
 ``` python
 obj.json_write(file,data)
+```
+
+
+### kdict
+
+*Syntax and default parameters:*
+
+``` python
+obj.kdict(**kwargs)
 ```
 
 
@@ -337,12 +365,30 @@ obj.safestr(name)
 ```
 
 
+### select
+
+*Syntax and default parameters:*
+
+``` python
+obj.select(key,list)
+```
+
+
 ### sfx
 
 *Syntax and default parameters:*
 
 ``` python
 obj.sfx(file,path=None,channel=sound,**kwargs)
+```
+
+
+### shuffle
+
+*Syntax and default parameters:*
+
+``` python
+obj.shuffle(array)
 ```
 
 
@@ -368,12 +414,11 @@ Let npc and mc do a chat.
 #### Using Label
 
 ``` python
-$ ramu.talk('rita','chat','label','phone')
+$ ramu.talk(npc_id='rita',what='chat',type='label')
 ```
 
 Make a phone talk using label (fallback):
 
-* `if exist` rita.phone_chat
 * `if exist` rita_chat
 * `if exist` chat
 
@@ -391,7 +436,7 @@ label rita:
 #### Using Json file
 
 ``` python
-$ ramu.talk('rita','chat','json')
+$ ramu.talk(npc_id='rita',what='conversation1',type='json')
 ```
 
 * file chat.json must on rita npc's path,
@@ -409,6 +454,17 @@ $ ramu.talk('rita','chat','json')
 
 ```
 
+you can validate the JSON on : https://jsonlint.com/
+
+### trait
+
+*Syntax and default parameters:*
+
+``` python
+obj.trait(which,value)
+```
+
+
 ### uid
 
 *Syntax and default parameters:*
@@ -421,7 +477,7 @@ Return Next Unique id for object creations.
 
 ---
 
-Generated Time: 06/01/20 10:23:23
+Generated Time: 06/25/20 22:35:01
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

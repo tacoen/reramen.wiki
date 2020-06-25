@@ -17,6 +17,15 @@ File: `ramen/300-plugins.rpy`
 ## action_shortcut
 File: `plugins/hud/shortcut.rpy`
 
+  Forget imagemap, use shortcut!
+
+``` python
+$ action_shortcut ({
+    'Enter Motel':{'icon':'log-in','action':Jump('lovemotel.inside')},
+    'Town Map':{'icon':'ico-map','action':Call('townmap')}
+})
+```
+
 ---
 
 ## collector
@@ -53,7 +62,7 @@ e " {icon=alert} Warning "
 ---
 
 ## inv_resnotify
-File: `plugins/hud/inventory-screen.rpy`
+File: `plugins/inventory/inventory-screen.rpy`
 
 ---
 
@@ -65,7 +74,7 @@ File: `ramen/200-item.rpy`
 ---
 
 ## labeloc
-File: `plugins/hud/inventory-screen.rpy`
+File: `plugins/inventory/inventory-screen.rpy`
 
 ---
 
@@ -115,11 +124,6 @@ File: `theme/element/notify.rpy`
 
 ---
 
-## ramen_overlay
-File: `theme/screens.rpy`
-
----
-
 ## ramen_plugins_build
 File: `ramen/300-plugins.rpy`
 
@@ -142,7 +146,7 @@ File: `plugins/rds/etc.rpy`
 
 ---
 
-Generated Time: 06/01/20 10:23:23
+Generated Time: 06/25/20 22:35:01
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 

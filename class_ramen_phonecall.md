@@ -25,7 +25,7 @@ Provide callback function for `phone_hangup`.
 *Syntax and default parameters:*
 
 ``` python
-obj.incoming(npc_id,what=None,type=label,prefix=False,side=phone-oncall,transform=<ATL Transform 4e25a50 (u'game/ramen/000-common.rpy', 30)>)
+obj.incoming(npc_id,what=None,type=label,prefix=False,side=phone-oncall,transform=<ATL Transform 498fc70 (u'game/ramen/000-common.rpy', 57)>)
 ```
 
 See: phonecall.talk
@@ -53,7 +53,7 @@ $ phonecall.outcoming('rita','chat')
 *Syntax and default parameters:*
 
 ``` python
-obj.talk(npc_id,what=None,type=label,prefix=False,side=phone-oncall,transform=<ATL Transform 4e25a50 (u'game/ramen/000-common.rpy', 30)>)
+obj.talk(npc_id,what=None,type=label,prefix=False,side=phone-oncall,transform=<ATL Transform 498fc70 (u'game/ramen/000-common.rpy', 57)>)
 ```
 
 ``` python
@@ -75,7 +75,7 @@ See: ramen_util.talk
 
 ---
 
-Generated Time: 06/01/20 10:23:23
+Generated Time: 06/25/20 22:35:01
 
 <small>Note This files created using ramen-dev makedoc() from working ramen ren'py project, same references may become a non existent.</small>
 
